@@ -36,7 +36,7 @@ If you want to build fonts manually on your own computer:
 
 ## License
 
-This Font Software is licensed under the SIL Open Font License, Version 1.1.
+Siglo is licensed under the SIL Open Font License, Version 1.1.
 This license is available with a FAQ at https://openfontlicense.org
 
 ## Repository Layout
