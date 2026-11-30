@@ -28,563 +28,563 @@ fontspector version: 1.9.1
 
 
 - ⚠️ **WARN** The following glyphs have overlaps but the overlaps bit is not set:
-* ntilde (U+00F1)
-* uni1EF0 (U+1EF0)
-* Edotaccent (U+0116)
-* uni20AD (U+20AD)
-* uni2461 (U+2461)
-* Ecircumflex (U+00CA)
-* uni2089 (U+2089)
-* utilde (U+0169)
-* OE.sc
-* Abreve (U+0102)
-* eth (U+00F0)
-* wacute (U+1E83)
-* colonmonetary (U+20A1)
-* uni0145.sc
-* eogonek (U+0119)
-* uni215A (U+215A)
-* quoteright (U+2019)
-* uni1EF5 (U+1EF5)
-* uni20A6 (U+20A6)
-* uni0312 (U+0312)
-* p (U+0070)
-* uni2074 (U+2074)
-* lslash (U+0142)
-* uni1EA7 (U+1EA7)
-* Eth.sc
-* uni0292 (U+0292)
 * Oslash.sc
-* uni00B9 (U+00B9)
-* uni2075 (U+2075)
-* currency (U+00A4)
-* uni1EB6 (U+1EB6)
-* Adieresis (U+00C4)
-* uni01EE (U+01EE)
-* uni1EAC (U+1EAC)
-* uni1EE7 (U+1EE7)
-* uni2154 (U+2154)
-* uni1EA6 (U+1EA6)
-* uni1EDE (U+1EDE)
-* uni2116 (U+2116)
-* e (U+0065)
-* germandbls (U+00DF)
-* G (U+0047)
-* eacute (U+00E9)
-* uni1EB9 (U+1EB9)
-* uni1EA1 (U+1EA1)
-* uni1EBA (U+1EBA)
-* uni1EA2 (U+1EA2)
-* Ntilde (U+00D1)
-* Emacron (U+0112)
-* uni0218 (U+0218)
-* uni2077 (U+2077)
-* Racute (U+0154)
-* uni01EE.sc
-* uni2078 (U+2078)
-* uni0145.loclMAH
-* nacute (U+0144)
-* uni1EAA (U+1EAA)
-* uni0146.loclMAH
-* uni021A.sc
-* uni1EA4 (U+1EA4)
-* W.sc
-* A.sc
-* uni0326.loclMAH
-* ubreve (U+016D)
-* OE (U+0152)
-* uni201F (U+201F)
-* Wgrave (U+1E80)
-* uni0122 (U+0122)
-* tcaron (U+0165)
-* uni021A (U+021A)
-* uni1EF0.sc
-* uni1EF4.sc
-* K (U+004B)
-* Dcaron (U+010E)
-* ecaron (U+011B)
-* emacron (U+0113)
-* uni2082 (U+2082)
-* uni2465 (U+2465)
-* uni2086 (U+2086)
-* uni0E3F (U+0E3F)
-* uni1EC6 (U+1EC6)
-* K.sc
-* seven.dnom
-* uni1EB0 (U+1EB0)
-* uni01E5 (U+01E5)
-* eight.numr
-* uni1EA9 (U+1EA9)
-* uni03A9.sc
-* eng (U+014B)
-* Ohorn.sc
-* uacute (U+00FA)
-* notequal (U+2260)
-* Atilde (U+00C3)
-* atilde (U+00E3)
-* three (U+0033)
-* iogonekdotless
-* N (U+004E)
-* six.numr
-* uni0136.sc
-* three.dnom
-* g (U+0067)
-* uni018F.sc
-* braceright (U+007D)
-* uni1EF9 (U+1EF9)
-* uni1EC4 (U+1EC4)
-* uni2153 (U+2153)
-* two.numr
-* uni0156 (U+0156)
-* uni1EE8.sc
-* P (U+0050)
-* Wgrave.sc
-* uni2157 (U+2157)
-* uni01DC (U+01DC)
-* uni2079 (U+2079)
-* lessequal (U+2264)
-* plus (U+002B)
-* uni0156.sc
-* summation (U+2211)
-* ae (U+00E6)
-* uni1EEE.sc
-* Oslashacute.sc
-* uni20A9 (U+20A9)
-* Atilde.sc
-* Pi.sc
-* w (U+0077)
-* N.sc
-* uni2460 (U+2460)
-* zcaron (U+017E)
-* Ygrave.sc
-* Ncaron.sc
-* Scedilla.sc
-* ohorn (U+01A1)
-* quotedblright (U+201D)
-* uni0162.sc
-* yacute (U+00FD)
-* Zdotaccent (U+017B)
-* one (U+0031)
-* udieresis (U+00FC)
-* Dcroat.sc
-* uni1EC7 (U+1EC7)
-* Wacute (U+1E82)
-* multiply (U+00D7)
-* greaterequal (U+2265)
-* uni0259 (U+0259)
-* uni01E8.sc
-* six.dnom
-* uni01EF (U+01EF)
-* iogonek (U+012F)
-* uni20BF (U+20BF)
-* Aacute (U+00C1)
-* abreve (U+0103)
-* Lacute.sc
-* semicolon (U+003B)
-* quotereversed (U+201B)
-* Amacron.sc
-* ecircumflex (U+00EA)
-* Eng.sc
-* Zacute.sc
-* eight.tf
-* gbreve (U+011F)
-* oslash (U+00F8)
-* uni2084 (U+2084)
-* Lslash.sc
-* Ntilde.sc
-* comma (U+002C)
-* Oslash (U+00D8)
-* Oslashacute (U+01FE)
-* B (U+0042)
-* uni1E9E.sc
-* Yacute.sc
-* scedilla (U+015F)
-* uni0394.sc
-* Z.sc
-* seven (U+0037)
-* four.numr
-* nine.numr
-* Hbar (U+0126)
-* uni20B1 (U+20B1)
-* uni0145.loclMAH.sc
-* gdotaccent (U+0121)
-* oneeighth (U+215B)
-* zacute (U+017A)
-* uni0146 (U+0146)
-* .notdef
-* Uhorn (U+01AF)
-* uni1EB2.sc
-* Mu.sc
-* at (U+0040)
-* Wdieresis (U+1E84)
-* q (U+0071)
-* Thorn.sc
-* uni1EC0 (U+1EC0)
-* uni0218.sc
-* zero.zero.tf
-* Yacute (U+00DD)
-* Ccedilla (U+00C7)
-* uni2462 (U+2462)
-* quotedblbase (U+201E)
-* uni013B.loclMAH.sc
-* uni2463 (U+2463)
-* fiveeighths (U+215D)
-* Egrave (U+00C8)
-* Gdotaccent (U+0120)
-* Zcaron.sc
-* R (U+0052)
-* uni1EBD (U+1EBD)
-* Rcaron.sc
-* dong (U+20AB)
-* pi (U+03C0)
-* Thorn (U+00DE)
-* uni1EE0 (U+1EE0)
-* Acircumflex.sc
-* uni1EAE (U+1EAE)
-* uni013C (U+013C)
-* Eogonek.sc
-* uni0326 (U+0326)
-* ordfeminine (U+00AA)
-* uni1EEA (U+1EEA)
-* uni1EE2 (U+1EE2)
-* M.sc
-* uni1EA8.sc
-* uni01CE (U+01CE)
-* logicalnot (U+00AC)
-* uni1EEB (U+1EEB)
-* uni2126 (U+2126)
-* Wcircumflex (U+0174)
-* ycircumflex (U+0177)
-* uogonek (U+0173)
-* uni1EB6.sc
-* Agrave (U+00C0)
-* Ohorn (U+01A0)
-* uni2156 (U+2156)
-* Gbreve (U+011E)
-* x (U+0078)
-* uni2155 (U+2155)
-* Aacute.sc
-* acircumflex (U+00E2)
-* uni03BC (U+03BC)
-* uni0219 (U+0219)
-* uni1EC1 (U+1EC1)
-* uni02BD (U+02BD)
-* ygrave (U+1EF3)
-* eight (U+0038)
-* four (U+0034)
-* uni1EE8 (U+1EE8)
-* oslashacute (U+01FF)
-* uni2081 (U+2081)
-* Iogonek.sc
-* Nacute (U+0143)
-* dcaron (U+010F)
-* braceleft.case
-* f (U+0066)
-* agrave (U+00E0)
-* section (U+00A7)
-* uni1EDF (U+1EDF)
-* uni1EEC (U+1EEC)
-* uni013B.loclMAH
-* uni1E20 (U+1E20)
-* uni20B2 (U+20B2)
-* uni0327 (U+0327)
-* uni1EB3 (U+1EB3)
-* uni01B7.sc
-* M (U+004D)
-* three.numr
-* trademark (U+2122)
-* two.tf
-* uni0163 (U+0163)
-* uni1EAC.sc
-* uni00B2 (U+00B2)
-* V.sc
-* Edieresis (U+00CB)
-* uni1EC2 (U+1EC2)
-* Tbar (U+0166)
-* wdieresis (U+1E85)
-* uniF8FF (U+F8FF)
-* Aring.sc
-* florin.sc
-* uni01D6 (U+01D6)
-* quoteleft (U+2018)
-* uni1EF1 (U+1EF1)
-* uni20B9 (U+20B9)
-* quotesinglbase (U+201A)
-* wgrave (U+1E81)
-* uni1EC3 (U+1EC3)
-* d (U+0064)
-* uni1EE5 (U+1EE5)
-* nine (U+0039)
-* uni2088 (U+2088)
-* uni1EB2 (U+1EB2)
-* Aogonek (U+0104)
-* Ecaron (U+011A)
-* adieresis (U+00E4)
-* five (U+0035)
-* two.dnom
-* gcaron (U+01E7)
-* uni2469 (U+2469)
-* uni1EE9 (U+1EE9)
-* uni1EA2.sc
-* radical (U+221A)
-* uni02BC (U+02BC)
-* uni2076 (U+2076)
-* Y.sc
-* uni2464 (U+2464)
-* uni20BD (U+20BD)
-* Mu (U+039C)
-* k (U+006B)
-* r (U+0072)
-* ugrave (U+00F9)
-* uni2126.sc
-* uni1EB1 (U+1EB1)
-* ampersand (U+0026)
-* uni1EE1 (U+1EE1)
-* Ldot.sc
-* uni013B.sc
-* uni021F (U+021F)
-* uni2468 (U+2468)
-* Nacute.sc
-* thorn (U+00FE)
-* one.tf
-* Ncaron (U+0147)
-* Hcircumflex (U+0124)
-* uni00B5 (U+00B5)
-* uni013B (U+013B)
-* uni02BB (U+02BB)
-* ucircumflex (U+00FB)
-* uni1EF6 (U+1EF6)
-* amacron (U+0101)
-* L (U+004C)
-* uni021B (U+021B)
-* uni013C.loclMAH
-* dcroat (U+0111)
-* uni0157 (U+0157)
-* Z (U+005A)
-* dagger (U+2020)
-* onehalf (U+00BD)
-* Q.sc
-* uni01D4 (U+01D4)
-* Eng (U+014A)
-* three.tf
-* uni1EA3 (U+1EA3)
-* uni03A9 (U+03A9)
-* florin (U+0192)
-* Euro (U+20AC)
-* Uogonek (U+0172)
-* Abreve.sc
-* uni1EA0.sc
-* ncaron (U+0148)
-* uni0145 (U+0145)
-* infinity (U+221E)
-* uni1EC5 (U+1EC5)
-* v (U+0076)
-* umacron (U+016B)
-* edotaccent (U+0117)
-* uni1EDB (U+1EDB)
-* six.tf
-* uni2113.sc
-* uni1EEE (U+1EEE)
-* Amacron (U+0100)
-* X (U+0058)
-* uni01DA (U+01DA)
-* uni1EDC (U+1EDC)
-* aacute (U+00E1)
-* dollar (U+0024)
-* uni0137 (U+0137)
-* zdotaccent (U+017C)
-* Zdotaccent.sc
-* Scedilla (U+015E)
-* seven.numr
-* uni1EA4.sc
-* uni01B7 (U+01B7)
-* uni0136 (U+0136)
-* b (U+0062)
-* E (U+0045)
-* F (U+0046)
-* Zacute (U+0179)
-* gcircumflex (U+011D)
-* uni1EDA (U+1EDA)
-* aogonek (U+0105)
-* uni1EED (U+1EED)
-* uni2085 (U+2085)
-* semicolon.case
-* product (U+220F)
-* wcircumflex (U+0175)
-* uni1EAE.sc
-* paragraph (U+00B6)
-* Ycircumflex.sc
-* uni01E9 (U+01E9)
-* ydieresis (U+00FF)
-* sterling (U+00A3)
-* yen (U+00A5)
-* uni1EB5 (U+1EB5)
-* uni2159 (U+2159)
-* Lcaron.sc
-* uni20AE (U+20AE)
-* uni1EEF (U+1EEF)
-* Racute.sc
-* Ccedilla.sc
-* uni20BE (U+20BE)
-* four.tf
-* uni20A8 (U+20A8)
-* uni1EB8 (U+1EB8)
-* Lacute (U+0139)
-* uni1EF8 (U+1EF8)
-* uni0122.sc
-* uni021E (U+021E)
-* n (U+006E)
-* Gcaron (U+01E6)
-* uni00B3 (U+00B3)
-* uni01CD.sc
-* t (U+0074)
-* uni1EB0.sc
-* Dcaron.sc
-* Ydieresis (U+0178)
-* uni0123 (U+0123)
-* uhorn (U+01B0)
-* uni1EDA.sc
-* eight.dnom
-* uni1EF7 (U+1EF7)
-* partialdiff (U+2202)
-* uni1EB4 (U+1EB4)
-* Hbar.sc
-* Ebreve (U+0114)
-* Gcircumflex (U+011C)
-* Adieresis.sc
-* H (U+0048)
 * uni20B5 (U+20B5)
-* uni2083 (U+2083)
-* tbar (U+0167)
-* Wcircumflex.sc
-* Rcaron (U+0158)
-* uni1E21 (U+1E21)
-* hbar (U+0127)
-* uni01E4.sc
-* Uhorn.sc
-* cedilla (U+00B8)
-* Aogonek.sc
-* AE (U+00C6)
-* A (U+0041)
-* plusminus (U+00B1)
-* m (U+006D)
-* asterisk (U+002A)
-* uhungarumlaut (U+0171)
-* uni2466 (U+2466)
-* edieresis (U+00EB)
-* Y (U+0059)
-* uni1EF6.sc
-* uni1EA5 (U+1EA5)
-* uni1EAD (U+1EAD)
-* ccedilla (U+00E7)
-* at.case
-* uni1EBE (U+1EBE)
-* uni1EDE.sc
-* Ldot (U+013F)
-* uni1EF4 (U+1EF4)
-* Eth (U+00D0)
-* oe (U+0153)
-* Agrave.sc
-* five.dnom
-* a (U+0061)
-* onequarter (U+00BC)
-* braceleft (U+007B)
-* estimated (U+212E)
-* Lcaron (U+013D)
+* uni01D6 (U+01D6)
+* uni021A.sc
+* uni2084 (U+2084)
+* oslashacute (U+01FF)
+* uni02BD (U+02BD)
 * uni1EEC.sc
-* uni1EE3 (U+1EE3)
-* Acircumflex (U+00C2)
-* seveneighths (U+215E)
-* five.numr
-* uni1EDD (U+1EDD)
-* Wdieresis.sc
-* u (U+0075)
-* Ydieresis.sc
-* uni20B4 (U+20B4)
-* one.dnom
-* uni20BA (U+20BA)
-* Aring (U+00C5)
-* D.sc
-* uni1EF8.sc
-* uni1EA6.sc
-* uni1EA8 (U+1EA8)
-* uni1EAF (U+1EAF)
-* P.sc
-* uni01E8 (U+01E8)
-* aring (U+00E5)
-* V (U+0056)
-* uni01E4 (U+01E4)
-* z (U+007A)
-* uni021E.sc
-* uni0162 (U+0162)
-* Pi (U+03A0)
-* two (U+0032)
-* uni2113 (U+2113)
-* four.dnom
-* braceright.case
-* ebreve (U+0115)
-* uni1EDC.sc
-* Q (U+0051)
-* y (U+0079)
-* daggerdbl (U+2021)
-* greater (U+003E)
-* Ycircumflex (U+0176)
-* racute (U+0155)
-* X.sc
-* hcircumflex (U+0125)
-* uni1E9E (U+1E9E)
-* W (U+0057)
-* uni1EAB (U+1EAB)
 * uni01CD (U+01CD)
-* uni0394 (U+0394)
-* threeeighths (U+215C)
-* uni1EA0 (U+1EA0)
-* uni1EE2.sc
-* six (U+0036)
-* D (U+0044)
-* Dcroat (U+0110)
-* nine.dnom
-* uni1EAA.sc
-* uni1EB4.sc
-* quotedblleft (U+201C)
-* numbersign (U+0023)
-* asciicircum (U+005E)
-* egrave (U+00E8)
+* udieresis (U+00FC)
+* Emacron (U+0112)
+* ebreve (U+0115)
+* uni1EE7 (U+1EE7)
+* Hcircumflex (U+0124)
+* Wcircumflex.sc
+* A (U+0041)
+* uni20B2 (U+20B2)
 * five.tf
-* rcaron (U+0159)
-* Zcaron (U+017D)
-* uni1EBB (U+1EBB)
-* nine.tf
-* Iogonek (U+012E)
-* uni01D8 (U+01D8)
-* R.sc
-* Uogonek.sc
+* egrave (U+00E8)
+* uni2116 (U+2116)
+* uni1EC4 (U+1EC4)
+* Acircumflex (U+00C2)
+* Wgrave (U+1E80)
+* uni2126 (U+2126)
 * uni2206 (U+2206)
-* less (U+003C)
-* Wacute.sc
-* uni1EBF (U+1EBF)
-* Eacute (U+00C9)
-* Eogonek (U+0118)
-* uni2158 (U+2158)
-* seven.tf
-* uni2087 (U+2087)
-* cent (U+00A2)
-* Tbar.sc
-* uni20BC (U+20BC)
-* uring (U+016F)
-* uni1EE0.sc
-* zero.zero
-* lozenge (U+25CA)
-* uni018F (U+018F)
-* one.numr
-* uni1EBC (U+1EBC)
-* Ygrave (U+1EF2)
+* AE (U+00C6)
+* Z.sc
+* Ycircumflex.sc
+* P.sc
+* Lacute.sc
+* Q.sc
+* Aacute (U+00C1)
+* Rcaron (U+0158)
+* eight.dnom
+* G (U+0047)
+* uni1EF8 (U+1EF8)
+* u (U+0075)
+* OE (U+0152)
 * h (U+0068)
+* trademark (U+2122)
+* uni1EC2 (U+1EC2)
+* cent (U+00A2)
+* Ygrave (U+1EF2)
+* zcaron (U+017E)
+* eth (U+00F0)
+* iogonekdotless
+* Ncaron.sc
+* Amacron.sc
+* threeeighths (U+215C)
+* uni20BA (U+20BA)
+* uni2078 (U+2078)
+* uni2468 (U+2468)
+* plus (U+002B)
+* yen (U+00A5)
+* Hbar (U+0126)
+* Abreve (U+0102)
+* seveneighths (U+215E)
+* braceleft (U+007B)
+* uni1EB4.sc
+* K (U+004B)
+* uni1EDE (U+1EDE)
+* uni013C (U+013C)
+* uni00B2 (U+00B2)
+* uni1EE3 (U+1EE3)
+* ubreve (U+016D)
+* uni01D4 (U+01D4)
+* wcircumflex (U+0175)
+* uni013B (U+013B)
+* Wgrave.sc
+* Lslash (U+0141)
+* uni1EF7 (U+1EF7)
+* uni1EB2 (U+1EB2)
+* uni1EB3 (U+1EB3)
+* uhorn (U+01B0)
+* uni01EE.sc
+* uni01D8 (U+01D8)
+* uni2088 (U+2088)
+* oe (U+0153)
+* Ydieresis (U+0178)
+* eogonek (U+0119)
+* three (U+0033)
+* W.sc
+* uni2083 (U+2083)
+* uni1EAC (U+1EAC)
+* Oslashacute (U+01FE)
+* Scedilla (U+015E)
+* uni1EBD (U+1EBD)
+* uni0312 (U+0312)
+* uni02BB (U+02BB)
+* Dcroat.sc
+* E (U+0045)
+* Ecaron (U+011A)
+* thorn (U+00FE)
+* atilde (U+00E3)
+* uni1EE8.sc
+* uni0157 (U+0157)
+* uni1EB6.sc
+* uni2113.sc
+* X.sc
+* uni1EE1 (U+1EE1)
+* t (U+0074)
+* uni1E9E.sc
+* quotedblright (U+201D)
+* Thorn.sc
+* Uogonek (U+0172)
+* Ohorn.sc
+* ordfeminine (U+00AA)
+* uni1EA3 (U+1EA3)
+* Zdotaccent.sc
+* uni0394.sc
+* uni2076 (U+2076)
+* estimated (U+212E)
+* summation (U+2211)
+* zdotaccent (U+017C)
+* wgrave (U+1E81)
+* Pi (U+03A0)
+* uni0219 (U+0219)
+* Ntilde (U+00D1)
+* uni1EAA (U+1EAA)
+* uni1EE2.sc
+* uni013B.loclMAH
+* Rcaron.sc
+* R.sc
+* eng (U+014B)
+* uni01CD.sc
+* colonmonetary (U+20A1)
+* uhungarumlaut (U+0171)
+* N.sc
+* p (U+0070)
+* Aogonek.sc
+* uni1EA2.sc
+* Ycircumflex (U+0176)
 * uni1EB7 (U+1EB7)
+* uni1EBA (U+1EBA)
+* V (U+0056)
+* utilde (U+0169)
+* v (U+0076)
 * uni1EEA.sc
-* threequarters (U+00BE)
+* four.dnom
+* uni1EF8.sc
+* K.sc
+* uni00B5 (U+00B5)
+* rcaron (U+0159)
+* aring (U+00E5)
+* uni20B9 (U+20B9)
+* uni1EB5 (U+1EB5)
+* Lslash.sc
+* uni1EB1 (U+1EB1)
+* uni1EED (U+1EED)
+* uni2463 (U+2463)
+* eight.numr
+* uni1EC1 (U+1EC1)
+* dcaron (U+010F)
+* n (U+006E)
+* A.sc
+* Tbar.sc
+* Wdieresis.sc
+* three.dnom
+* uni1EC6 (U+1EC6)
+* uni20B4 (U+20B4)
+* uni2466 (U+2466)
+* Yacute.sc
+* braceleft.case
+* Gcaron (U+01E6)
+* nine.numr
+* ucircumflex (U+00FB)
+* Zdotaccent (U+017B)
+* uni1EA4.sc
+* uni20A8 (U+20A8)
+* uni0292 (U+0292)
+* uni20BD (U+20BD)
+* m (U+006D)
+* wacute (U+1E83)
+* uni1EA8 (U+1EA8)
+* uni1EA0.sc
+* uni00B3 (U+00B3)
+* semicolon (U+003B)
+* asciicircum (U+005E)
+* edotaccent (U+0117)
+* uni0136 (U+0136)
+* uni1EDC.sc
+* section (U+00A7)
+* dong (U+20AB)
+* uni2157 (U+2157)
+* eight.tf
+* Edieresis (U+00CB)
+* uni01EF (U+01EF)
+* quoteleft (U+2018)
+* florin.sc
+* uni03BC (U+03BC)
+* paragraph (U+00B6)
+* uni1EF6 (U+1EF6)
+* uni1EA7 (U+1EA7)
+* braceright (U+007D)
+* uni1EA6 (U+1EA6)
+* Ydieresis.sc
+* oneeighth (U+215B)
+* uni0162 (U+0162)
+* Adieresis.sc
+* uni1EEC (U+1EEC)
+* Iogonek (U+012E)
+* scedilla (U+015F)
+* uacute (U+00FA)
+* uni1EF4.sc
+* nine (U+0039)
 * L.sc
-* Lslash (U+0141) [code: no-overlaps-bit]
+* uni2460 (U+2460)
+* onehalf (U+00BD)
+* adieresis (U+00E4)
+* Z (U+005A)
+* uni1EAE.sc
+* nacute (U+0144)
+* uni0122.sc
+* OE.sc
+* Gcircumflex (U+011C)
+* braceright.case
+* uni1EAC.sc
+* emacron (U+0113)
+* Lcaron.sc
+* amacron (U+0101)
+* uni2081 (U+2081)
+* uni021F (U+021F)
+* uni2155 (U+2155)
+* four (U+0034)
+* Oslash (U+00D8)
+* abreve (U+0103)
+* H (U+0048)
+* .notdef
+* Ecircumflex (U+00CA)
+* Thorn (U+00DE)
+* six (U+0036)
+* uni1EE0.sc
+* four.numr
+* D (U+0044)
+* Wacute.sc
+* notequal (U+2260)
+* uni1EE8 (U+1EE8)
+* uni021B (U+021B)
+* uni2462 (U+2462)
+* nine.dnom
+* plusminus (U+00B1)
+* uni1EAF (U+1EAF)
+* z (U+007A)
+* k (U+006B)
+* uni01DA (U+01DA)
+* uni01DC (U+01DC)
+* D.sc
+* uni01EE (U+01EE)
+* uni1EE5 (U+1EE5)
+* uni1E21 (U+1E21)
+* ydieresis (U+00FF)
+* uni02BC (U+02BC)
+* uni1EAA.sc
+* uni1E20 (U+1E20)
+* uni1EDD (U+1EDD)
+* ae (U+00E6)
+* ygrave (U+1EF3)
+* uni2085 (U+2085)
+* uni1EA8.sc
+* radical (U+221A)
+* five.numr
+* uni2126.sc
+* e (U+0065)
+* Adieresis (U+00C4)
+* q (U+0071)
+* one.tf
+* Atilde (U+00C3)
+* uni018F.sc
+* uni20AE (U+20AE)
+* uni1EEE.sc
+* Eng.sc
+* Eth.sc
+* gbreve (U+011F)
+* uni1EAB (U+1EAB)
+* yacute (U+00FD)
+* uni2156 (U+2156)
+* uni013B.loclMAH.sc
+* Ntilde.sc
+* onequarter (U+00BC)
+* Mu.sc
+* five.dnom
+* uni2077 (U+2077)
+* Racute.sc
+* uni1EA0 (U+1EA0)
+* uniF8FF (U+F8FF)
+* Egrave (U+00C8)
+* uni01E4.sc
+* logicalnot (U+00AC)
+* wdieresis (U+1E85)
+* aogonek (U+0105)
+* F (U+0046)
+* seven (U+0037)
+* Tbar (U+0166)
+* uni0259 (U+0259)
+* germandbls (U+00DF)
+* x (U+0078)
+* uni20AD (U+20AD)
+* Uhorn.sc
+* partialdiff (U+2202)
+* uni2469 (U+2469)
+* three.tf
+* uni021E.sc
+* uni0394 (U+0394)
+* uni2153 (U+2153)
+* uni1EDB (U+1EDB)
+* lessequal (U+2264)
+* ncaron (U+0148)
+* uni01B7.sc
+* six.numr
+* uni1EB6 (U+1EB6)
+* ccedilla (U+00E7)
+* d (U+0064)
+* uni0162.sc
+* uni2465 (U+2465)
+* eacute (U+00E9)
+* Eth (U+00D0)
+* M (U+004D)
+* iogonek (U+012F)
+* uni03A9.sc
+* four.tf
+* Lcaron (U+013D)
+* uni1EB0 (U+1EB0)
+* Zcaron (U+017D)
+* uni1EEB (U+1EEB)
+* ugrave (U+00F9)
+* Ncaron (U+0147)
+* uni1EA2 (U+1EA2)
+* Nacute.sc
+* uni01B7 (U+01B7)
+* Ccedilla (U+00C7)
+* ecircumflex (U+00EA)
+* quoteright (U+2019)
+* fiveeighths (U+215D)
+* Uhorn (U+01AF)
+* Ldot (U+013F)
+* Wcircumflex (U+0174)
+* uni1EBB (U+1EBB)
+* tcaron (U+0165)
+* six.tf
+* dagger (U+2020)
+* uni1EAD (U+1EAD)
+* Ccedilla.sc
+* greaterequal (U+2265)
+* Eogonek.sc
+* uni0145.loclMAH
+* uni018F (U+018F)
+* uni0326 (U+0326)
+* r (U+0072)
+* uni01E4 (U+01E4)
+* uni20A6 (U+20A6)
+* uni2082 (U+2082)
+* Yacute (U+00DD)
+* Hbar.sc
+* Ldot.sc
+* uni1EF4 (U+1EF4)
+* uni1EBE (U+1EBE)
+* uni1EA9 (U+1EA9)
+* uni0137 (U+0137)
+* uni20BE (U+20BE)
+* uni0326.loclMAH
+* quotesinglbase (U+201A)
+* tbar (U+0167)
+* Ygrave.sc
+* V.sc
+* uni0122 (U+0122)
+* Wacute (U+1E82)
+* Ohorn (U+01A0)
+* nine.tf
+* uni1EE2 (U+1EE2)
+* one.dnom
+* racute (U+0155)
+* uni1EC5 (U+1EC5)
+* uni2079 (U+2079)
+* currency (U+00A4)
+* greater (U+003E)
+* uni20B1 (U+20B1)
+* uni1EF0.sc
+* two.numr
+* threequarters (U+00BE)
+* seven.numr
+* Acircumflex.sc
+* N (U+004E)
+* uni0156 (U+0156)
+* Wdieresis (U+1E84)
+* uni1EA4 (U+1EA4)
+* Y (U+0059)
+* uni1EDC (U+1EDC)
+* uni1EBF (U+1EBF)
+* uni1EEF (U+1EEF)
+* Eogonek (U+0118)
+* gcircumflex (U+011D)
+* Dcroat (U+0110)
+* uni0145.sc
+* uni2086 (U+2086)
+* Aring (U+00C5)
+* uni0146.loclMAH
+* uni1EF5 (U+1EF5)
+* less (U+003C)
+* uni021E (U+021E)
+* Iogonek.sc
+* uni20A9 (U+20A9)
+* uni201F (U+201F)
+* uni1EB0.sc
+* g (U+0067)
+* uni0145 (U+0145)
+* uni2087 (U+2087)
+* Gdotaccent (U+0120)
+* uni0327 (U+0327)
+* M.sc
+* Oslashacute.sc
+* a (U+0061)
+* uni1EEA (U+1EEA)
+* uni1EA1 (U+1EA1)
+* umacron (U+016B)
+* sterling (U+00A3)
+* lslash (U+0142)
+* ecaron (U+011B)
+* zero.zero
+* uni2158 (U+2158)
+* Agrave (U+00C0)
+* uni1E9E (U+1E9E)
+* infinity (U+221E)
+* R (U+0052)
+* uni021A (U+021A)
+* at.case
+* two.dnom
+* acircumflex (U+00E2)
+* uni01CE (U+01CE)
+* hcircumflex (U+0125)
+* lozenge (U+25CA)
+* uni1EE9 (U+1EE9)
+* Dcaron (U+010E)
+* uni1EDF (U+1EDF)
+* uni2461 (U+2461)
+* Zacute.sc
+* uni1EB9 (U+1EB9)
+* uni1EF1 (U+1EF1)
+* ycircumflex (U+0177)
+* zacute (U+017A)
+* uni0145.loclMAH.sc
+* uni1EF6.sc
+* uni1EAE (U+1EAE)
+* uni1EDA (U+1EDA)
+* X (U+0058)
+* quotedblleft (U+201C)
+* florin (U+0192)
+* two (U+0032)
+* uni20BF (U+20BF)
+* gcaron (U+01E7)
+* Pi.sc
+* uring (U+016F)
+* uni1EEE (U+1EEE)
+* uni1EB4 (U+1EB4)
+* uni1EA5 (U+1EA5)
+* Nacute (U+0143)
+* uni2113 (U+2113)
+* Aacute.sc
+* Zacute (U+0179)
+* uni1EB2.sc
+* hbar (U+0127)
+* Racute (U+0154)
+* uni0156.sc
+* uni215A (U+215A)
+* L (U+004C)
+* uni0136.sc
+* uni2154 (U+2154)
+* product (U+220F)
+* uni1EB8 (U+1EB8)
+* uni1EE0 (U+1EE0)
+* Q (U+0051)
+* Y.sc
+* uni2089 (U+2089)
+* Ebreve (U+0114)
+* multiply (U+00D7)
+* dcroat (U+0111)
+* one (U+0031)
+* agrave (U+00E0)
+* daggerdbl (U+2021)
+* uni2075 (U+2075)
+* b (U+0062)
+* uni1EA6.sc
+* uni0218.sc
+* aacute (U+00E1)
+* Atilde.sc
+* Gbreve (U+011E)
+* uni0146 (U+0146)
+* dollar (U+0024)
+* uni1EDE.sc
+* uni013B.sc
+* w (U+0077)
+* pi (U+03C0)
+* uni013C.loclMAH
+* comma (U+002C)
+* ampersand (U+0026)
+* Zcaron.sc
+* uni2074 (U+2074)
+* three.numr
+* Mu (U+039C)
+* uni20BC (U+20BC)
+* uni0E3F (U+0E3F)
+* uni0163 (U+0163)
+* uni1EC0 (U+1EC0)
+* Amacron (U+0100)
+* uni1EF0 (U+1EF0)
+* ohorn (U+01A1)
+* at (U+0040)
+* Aogonek (U+0104)
+* uni01E9 (U+01E9)
+* Euro (U+20AC)
+* semicolon.case
+* edieresis (U+00EB)
+* uni00B9 (U+00B9)
+* Agrave.sc
+* ntilde (U+00F1)
+* gdotaccent (U+0121)
+* uni1EBC (U+1EBC)
+* Uogonek.sc
+* numbersign (U+0023)
+* uni01E8.sc
+* Scedilla.sc
+* uni01E5 (U+01E5)
+* uni1EC7 (U+1EC7)
+* uni0123 (U+0123)
+* seven.dnom
+* P (U+0050)
+* eight (U+0038)
+* seven.tf
+* uni1EF9 (U+1EF9)
+* y (U+0079)
+* Dcaron.sc
+* uni2159 (U+2159)
+* asterisk (U+002A)
+* five (U+0035)
+* quotereversed (U+201B)
+* Edotaccent (U+0116)
+* quotedblbase (U+201E)
+* uogonek (U+0173)
+* Lacute (U+0139)
+* one.numr
+* W (U+0057)
+* uni1EC3 (U+1EC3)
+* uni03A9 (U+03A9)
+* uni1EDA.sc
+* Eacute (U+00C9)
+* uni01E8 (U+01E8)
+* uni2464 (U+2464)
+* Eng (U+014A)
+* zero.zero.tf
+* f (U+0066)
+* oslash (U+00F8)
+* Abreve.sc
+* two.tf
+* B (U+0042)
+* six.dnom
+* Aring.sc
+* uni0218 (U+0218)
+* cedilla (U+00B8) [code: no-overlaps-bit]
   
   
 
@@ -637,25 +637,25 @@ If you registered it recently, then it's safe to ignore this warning message. Ot
 
 - ⚠️ **WARN** fonts/variable/Siglo[wght].ttf: The following codepoints supported by the font are not covered by any subsets defined in the font's metadata file, and will never be served. You can solve this by either manually adding additional subset declarations to METADATA.pb, or by editing the glyphset definitions.
 
-* U+02D8 BREVE: try adding one of: canadian-aboriginal, yi
-* U+02D9 DOT ABOVE: try adding one of: canadian-aboriginal, yi
+* U+02D8 BREVE: try adding one of: yi, canadian-aboriginal
+* U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal
 * U+02DB OGONEK: try adding one of: yi, canadian-aboriginal
-* U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: math, coptic, tifinagh, cherokee
+* U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: tifinagh, cherokee, math, coptic
 * U+0306 COMBINING BREVE: try adding one of: tifinagh, old-permic
-* U+0307 COMBINING DOT ABOVE: try adding one of: todhri, math, coptic, duployan, syriac, tifinagh, old-permic, malayalam, tai-le, hebrew, canadian-aboriginal
+* U+0307 COMBINING DOT ABOVE: try adding one of: coptic, hebrew, malayalam, math, tai-le, todhri, canadian-aboriginal, old-permic, duployan, syriac, tifinagh
 * U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan
-* U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: cherokee, osage
+* U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee
 * U+030C COMBINING CARON: try adding one of: cherokee, tai-le
 * U+0312 COMBINING TURNED COMMA ABOVE: try adding math
 * U+0326 COMBINING COMMA BELOW: try adding math
 * U+0327 COMBINING CEDILLA: try adding math
 * U+0338 COMBINING LONG SOLIDUS OVERLAY: try adding math
-* U+0394 GREEK CAPITAL LETTER DELTA: try adding one of: greek, math, elbasan
-* U+039C GREEK CAPITAL LETTER MU: try adding one of: elbasan, math, greek
-* U+03A0 GREEK CAPITAL LETTER PI: try adding one of: math, greek, elbasan
-* U+03A9 GREEK CAPITAL LETTER OMEGA: try adding one of: greek, math, elbasan
+* U+0394 GREEK CAPITAL LETTER DELTA: try adding one of: elbasan, greek, math
+* U+039C GREEK CAPITAL LETTER MU: try adding one of: greek, elbasan, math
+* U+03A0 GREEK CAPITAL LETTER PI: try adding one of: math, elbasan, greek
+* U+03A9 GREEK CAPITAL LETTER OMEGA: try adding one of: math, greek, elbasan
 * U+03BC GREEK SMALL LETTER MU: try adding one of: greek, math
-* U+03C0 GREEK SMALL LETTER PI: try adding one of: math, yi, greek
+* U+03C0 GREEK SMALL LETTER PI: try adding one of: greek, yi, math
 * U+0E3F THAI CURRENCY SYMBOL BAHT: try adding thai
 * U+2000 EN QUAD: try adding symbols2
 * U+2001 EM QUAD: try adding symbols2
@@ -669,7 +669,7 @@ If you registered it recently, then it's safe to ignore this warning message. Ot
 * U+2016 DOUBLE VERTICAL LINE: try adding math
 * U+201B SINGLE HIGH-REVERSED-9 QUOTATION MARK: try adding adlam
 * U+2021 DOUBLE DAGGER: try adding adlam
-* U+202F NARROW NO-BREAK SPACE: try adding one of: yi, mongolian, phags-pa
+* U+202F NARROW NO-BREAK SPACE: try adding one of: mongolian, yi, phags-pa
 * U+2030 PER MILLE SIGN: try adding adlam
 * U+205F MEDIUM MATHEMATICAL SPACE: try adding math
 * U+2070 SUPERSCRIPT ZERO: try adding math
@@ -704,13 +704,13 @@ If you registered it recently, then it's safe to ignore this warning message. Ot
 * U+215C VULGAR FRACTION THREE EIGHTHS: try adding symbols
 * U+215D VULGAR FRACTION FIVE EIGHTHS: try adding symbols
 * U+215E VULGAR FRACTION SEVEN EIGHTHS: try adding symbols
-* U+2190 LEFTWARDS ARROW: try adding one of: math, symbols
+* U+2190 LEFTWARDS ARROW: try adding one of: symbols, math
 * U+2192 RIGHTWARDS ARROW: try adding one of: math, symbols
-* U+2194 LEFT RIGHT ARROW: try adding one of: symbols, math
+* U+2194 LEFT RIGHT ARROW: try adding one of: math, symbols
 * U+2195 UP DOWN ARROW: try adding one of: symbols, math
-* U+2196 NORTH WEST ARROW: try adding one of: math, symbols
+* U+2196 NORTH WEST ARROW: try adding one of: symbols, math
 * U+2197 NORTH EAST ARROW: try adding one of: math, symbols
-* U+2198 SOUTH EAST ARROW: try adding one of: symbols, math
+* U+2198 SOUTH EAST ARROW: try adding one of: math, symbols
 * U+2199 SOUTH WEST ARROW: try adding one of: math, symbols
 * U+2202 PARTIAL DIFFERENTIAL: try adding math
 * U+2206 INCREMENT: try adding math
@@ -724,15 +724,15 @@ If you registered it recently, then it's safe to ignore this warning message. Ot
 * U+2264 LESS-THAN OR EQUAL TO: try adding math
 * U+2265 GREATER-THAN OR EQUAL TO: try adding math
 * U+2460 CIRCLED DIGIT ONE: try adding one of: yi, symbols, mongolian
-* U+2461 CIRCLED DIGIT TWO: try adding one of: symbols, yi, mongolian
-* U+2462 CIRCLED DIGIT THREE: try adding one of: yi, symbols, mongolian
+* U+2461 CIRCLED DIGIT TWO: try adding one of: mongolian, symbols, yi
+* U+2462 CIRCLED DIGIT THREE: try adding one of: yi, mongolian, symbols
 * U+2463 CIRCLED DIGIT FOUR: try adding one of: mongolian, symbols, yi
-* U+2464 CIRCLED DIGIT FIVE: try adding one of: yi, symbols, mongolian
-* U+2465 CIRCLED DIGIT SIX: try adding one of: mongolian, yi, symbols
-* U+2466 CIRCLED DIGIT SEVEN: try adding one of: symbols, mongolian, yi
-* U+2467 CIRCLED DIGIT EIGHT: try adding one of: mongolian, symbols, yi
-* U+2468 CIRCLED DIGIT NINE: try adding one of: yi, mongolian, symbols
-* U+2469 CIRCLED NUMBER TEN: try adding one of: yi, mongolian, symbols
+* U+2464 CIRCLED DIGIT FIVE: try adding one of: symbols, mongolian, yi
+* U+2465 CIRCLED DIGIT SIX: try adding one of: mongolian, symbols, yi
+* U+2466 CIRCLED DIGIT SEVEN: try adding one of: mongolian, yi, symbols
+* U+2467 CIRCLED DIGIT EIGHT: try adding one of: symbols, yi, mongolian
+* U+2468 CIRCLED DIGIT NINE: try adding one of: mongolian, symbols, yi
+* U+2469 CIRCLED NUMBER TEN: try adding one of: mongolian, yi, symbols
 * U+24EA CIRCLED DIGIT ZERO: try adding symbols
 * U+24FF NEGATIVE CIRCLED DIGIT ZERO: try adding symbols
 * U+25A0 BLACK SQUARE: try adding symbols
@@ -742,14 +742,14 @@ If you registered it recently, then it's safe to ignore this warning message. Ot
 * U+25B6 BLACK RIGHT-POINTING TRIANGLE: try adding symbols
 * U+25B7 WHITE RIGHT-POINTING TRIANGLE: try adding one of: symbols, math
 * U+25BC BLACK DOWN-POINTING TRIANGLE: try adding symbols
-* U+25BD WHITE DOWN-POINTING TRIANGLE: try adding one of: symbols, math
+* U+25BD WHITE DOWN-POINTING TRIANGLE: try adding one of: math, symbols
 * U+25C0 BLACK LEFT-POINTING TRIANGLE: try adding symbols
-* U+25C1 WHITE LEFT-POINTING TRIANGLE: try adding one of: symbols, math
+* U+25C1 WHITE LEFT-POINTING TRIANGLE: try adding one of: math, symbols
 * U+25C6 BLACK DIAMOND: try adding symbols
 * U+25C7 WHITE DIAMOND: try adding symbols
 * U+25CA LOZENGE: try adding one of: math, symbols
 * U+25CB WHITE CIRCLE: try adding symbols
-* U+25CC DOTTED CIRCLE: try adding one of: newa, saurashtra, javanese, meetei-mayek, music, mongolian, tagbanwa, adlam, miao, batak, grantha, masaram-gondi, thaana, limbu, myanmar, modi, sharada, chakma, marchen, buhid, gujarati, khojki, osage, math, pahawh-hmong, gunjala-gondi, siddham, soyombo, mende-kikakui, syriac, tifinagh, canadian-aboriginal, tirhuta, yi, zanabazar-square, rejang, elbasan, warang-citi, devanagari, lepcha, khudawadi, cham, bhaiksuki, gurmukhi, lao, tai-viet, oriya, old-permic, tai-le, telugu, symbols, buginese, takri, caucasian-albanian, duployan, brahmi, dogra, kharoshthi, kayah-li, tagalog, hebrew, balinese, armenian, khmer, syloti-nagri, new-tai-lue, psalter-pahlavi, sinhala, ahom, hanifi-rohingya, tibetan, sundanese, kannada, bassa-vah, tai-tham, manichaean, phags-pa, sogdian, mandaic, wancho, kaithi, nko, bengali, tamil, malayalam, coptic, mahajani, hanunoo, thai
+* U+25CC DOTTED CIRCLE: try adding one of: mahajani, math, tai-viet, tibetan, limbu, grantha, tirhuta, tai-le, nko, coptic, thaana, kaithi, armenian, miao, mongolian, oriya, dogra, myanmar, sogdian, modi, tagbanwa, thai, batak, bengali, kannada, old-permic, elbasan, warang-citi, zanabazar-square, syriac, cham, tai-tham, khudawadi, yi, duployan, javanese, sharada, newa, buhid, kayah-li, wancho, hanunoo, saurashtra, pahawh-hmong, soyombo, meetei-mayek, syloti-nagri, siddham, lao, khmer, manichaean, rejang, ahom, khojki, hebrew, gujarati, adlam, hanifi-rohingya, gurmukhi, devanagari, gunjala-gondi, kharoshthi, malayalam, masaram-gondi, music, osage, canadian-aboriginal, mandaic, caucasian-albanian, brahmi, balinese, buginese, lepcha, new-tai-lue, phags-pa, psalter-pahlavi, sundanese, bassa-vah, symbols, tagalog, sinhala, chakma, mende-kikakui, marchen, takri, bhaiksuki, tamil, telugu, tifinagh
 * U+25CF BLACK CIRCLE: try adding symbols
 * U+2776 DINGBAT NEGATIVE CIRCLED DIGIT ONE: try adding symbols
 * U+2777 DINGBAT NEGATIVE CIRCLED DIGIT TWO: try adding symbols
