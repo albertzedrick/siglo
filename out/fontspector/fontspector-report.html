@@ -276,13 +276,13 @@ you're checking.</p>
         <h2>Summary</h2>
     <table>
     <tr>
-        <th>⚠️ WARN</th><th>ℹ️ INFO</th><th>✅ PASS</th><th>⏩ SKIP</th>
+        <th>💥 ERROR</th><th>⚠️ WARN</th><th>ℹ️ INFO</th><th>✅ PASS</th><th>⏩ SKIP</th>
     </tr>
     <tr>
-        <td>3 </td> <td>13 </td> <td>137 </td> <td>59 </td> 
+        <td>1 </td> <td>5 </td> <td>13 </td> <td>134 </td> <td>59 </td> 
     </tr>
     <tr>
-        <td>1%</td> <td>6%</td> <td>65%</td> <td>28%</td> 
+        <td>0%</td> <td>2%</td> <td>6%</td> <td>63%</td> <td>28%</td> 
     </tr>
 </table>
 
@@ -337,6 +337,74 @@ immediately.
     
 
     
+        <h3>Check if each glyph has the recommended amount of contours.</h3>
+<div class='check__idlabel'>Check ID: contour_count</div>
+
+<div class="rationale">
+    
+
+</div>
+
+
+    
+        <details>
+            <summary>
+                ⚠️
+                Siglo[wght].ttf
+                
+            </summary>
+            <div>
+                <ul>
+                
+                
+                        <li class='details_item'>
+                            <span class='details_indicator'>
+                            ⚠️ WARN
+                            </span>
+
+                            <span class='details_text'>
+                                
+                                    <p>This check inspects the glyph outlines and detects the total number of contours in each of them. The expected values are
+inferred from the typical amounts of contours observed in a
+large collection of reference font families. The divergences
+listed below may simply indicate a significantly different
+design on some of your glyphs. On the other hand, some of these
+may flag actual bugs in the font such as glyphs mapped to an
+incorrect codepoint. Please consider reviewing the design and
+codepoint assignment of these to make sure they are correct.</p>
+<pre><code>The following glyphs do not have the recommended number of contours:
+</code></pre>
+<ul>
+<li>AE.sc (unencoded): found 4, expected one of: [2]</li>
+<li>B.sc (unencoded): found 2, expected one of: [3, 53]</li>
+<li>E.sc (unencoded): found 2, expected one of: [1, 41]</li>
+<li>Eacute.sc (unencoded): found 3, expected one of: [2]</li>
+<li>Ebreve.sc (unencoded): found 3, expected one of: [2]</li>
+<li>Ecaron.sc (unencoded): found 3, expected one of: [2]</li>
+<li>Ecircumflex.sc (unencoded): found 3, expected one of: [2]</li>
+<li>Edieresis.sc (unencoded): found 4, expected one of: [3]</li>
+<li>Egrave.sc (unencoded): found 3, expected one of: [2]</li>
+<li>Emacron.sc (unencoded): found 3, expected one of: [2]</li>
+<li>F.sc (unencoded): found 2, expected one of: [1, 32]</li>
+<li>G.sc (unencoded): found 2, expected one of: [1]</li>
+<li>Gdotaccent.sc (unencoded): found 3, expected one of: [2]</li>
+<li>H.sc (unencoded): found 3, expected one of: [1, 41]</li>
+<li>K.sc (unencoded): found 3, expected one of: [1, 2]</li>
+<li>OE.sc (unencoded): found 3, expected one of: [2]</li>
+</ul>
+                                
+                                
+                                     [code: contour-count]
+                                
+                            </span>
+                        </li>
+                
+                
+                </ul>
+            </div>
+        </details>
+    
+
 
     
 
@@ -345,6 +413,49 @@ immediately.
     
 
     
+
+    
+
+    
+        <h3>Familyname must be unique according to namecheck.fontdata.com</h3>
+<div class='check__idlabel'>Check ID: fontdata_namecheck</div>
+
+<div class="rationale">
+    
+
+</div>
+
+
+    
+        <details>
+            <summary>
+                💥
+                Siglo[wght].ttf
+                
+            </summary>
+            <div>
+                <ul>
+                
+                
+                        <li class='details_item'>
+                            <span class='details_indicator'>
+                            💥 ERROR
+                            </span>
+
+                            <span class='details_text'>
+                                
+                                    <p>Error: A network error occurred: Failed to access: <a href="http://namecheck.fontdata.com/">http://namecheck.fontdata.com/</a>. error sending request for url (<a href="http://namecheck.fontdata.com/api/?q=Siglo+Thin">http://namecheck.fontdata.com/api/?q=Siglo+Thin</a>)</p>
+                                
+                                
+                            </span>
+                        </li>
+                
+                
+                </ul>
+            </div>
+        </details>
+    
+
 
     
 
@@ -484,563 +595,591 @@ immediately.
                                 
                                     <p>The following glyphs have overlaps but the overlaps bit is not set:</p>
 <ul>
-<li>ae (U+00E6)</li>
-<li>X.sc</li>
-<li>uni1EBF (U+1EBF)</li>
-<li>ncaron (U+0148)</li>
-<li>Wacute (U+1E82)</li>
-<li>six.tf</li>
-<li>uni2206 (U+2206)</li>
-<li>Ecircumflex (U+00CA)</li>
-<li>eogonek (U+0119)</li>
-<li>uacute (U+00FA)</li>
-<li>three.tf</li>
-<li>uni0146 (U+0146)</li>
-<li>W (U+0057)</li>
-<li>uni1EB1 (U+1EB1)</li>
-<li>N.sc</li>
-<li>uni1EF8 (U+1EF8)</li>
-<li>zero.zero.tf</li>
-<li>uni1EF8.sc</li>
-<li>Ntilde.sc</li>
-<li>uni2076 (U+2076)</li>
-<li>uni2079 (U+2079)</li>
-<li>Aacute.sc</li>
-<li>notequal (U+2260)</li>
-<li>logicalnot (U+00AC)</li>
-<li>uni1EE3 (U+1EE3)</li>
-<li>semicolon.case</li>
-<li>uni01E8 (U+01E8)</li>
-<li>numbersign (U+0023)</li>
-<li>X (U+0058)</li>
-<li>uni2085 (U+2085)</li>
-<li>at (U+0040)</li>
-<li>uni20A6 (U+20A6)</li>
-<li>Acircumflex.sc</li>
-<li>Oslash (U+00D8)</li>
-<li>uni0156 (U+0156)</li>
-<li>b (U+0062)</li>
-<li>uni01EF (U+01EF)</li>
-<li>uni2084 (U+2084)</li>
-<li>Aogonek (U+0104)</li>
-<li>G (U+0047)</li>
-<li>Oslashacute (U+01FE)</li>
-<li>uni01E5 (U+01E5)</li>
-<li>gcaron (U+01E7)</li>
-<li>six (U+0036)</li>
-<li>Zcaron.sc</li>
-<li>seven.tf</li>
-<li>comma (U+002C)</li>
-<li>Pi.sc</li>
-<li>abreve (U+0103)</li>
-<li>iogonek (U+012F)</li>
-<li>uni0146.loclMAH</li>
-<li>uni0394 (U+0394)</li>
-<li>thorn (U+00FE)</li>
-<li>Ncaron (U+0147)</li>
-<li>uni1EB0 (U+1EB0)</li>
-<li>daggerdbl (U+2021)</li>
-<li>lozenge (U+25CA)</li>
-<li>eacute (U+00E9)</li>
-<li>uni1EBD (U+1EBD)</li>
-<li>oneeighth (U+215B)</li>
-<li>edotaccent (U+0117)</li>
-<li>uni1EB2 (U+1EB2)</li>
-<li>uni00B2 (U+00B2)</li>
-<li>uni20AD (U+20AD)</li>
-<li>braceleft.case</li>
-<li>radical (U+221A)</li>
-<li>zcaron (U+017E)</li>
-<li>uni2460 (U+2460)</li>
-<li>two.tf</li>
-<li>scedilla (U+015F)</li>
-<li>M (U+004D)</li>
-<li>u (U+0075)</li>
-<li>wcircumflex (U+0175)</li>
-<li>Pi (U+03A0)</li>
-<li>threeeighths (U+215C)</li>
-<li>multiply (U+00D7)</li>
-<li>uni0292 (U+0292)</li>
-<li>Gcircumflex (U+011C)</li>
-<li>uni021E (U+021E)</li>
-<li>uni02BD (U+02BD)</li>
-<li>uni018F (U+018F)</li>
-<li>uni1EAE.sc</li>
-<li>uni01E9 (U+01E9)</li>
-<li>uni1EA4 (U+1EA4)</li>
-<li>Atilde (U+00C3)</li>
-<li>uni1EA4.sc</li>
-<li>uni1EC7 (U+1EC7)</li>
-<li>uni2155 (U+2155)</li>
-<li>uni2461 (U+2461)</li>
-<li>Acircumflex (U+00C2)</li>
-<li>uni1EA0.sc</li>
-<li>W.sc</li>
-<li>uni01B7.sc</li>
-<li>uni2468 (U+2468)</li>
-<li>summation (U+2211)</li>
-<li>nine.dnom</li>
-<li>uni0162 (U+0162)</li>
-<li>uni1EBC (U+1EBC)</li>
-<li>uni0136.sc</li>
-<li>egrave (U+00E8)</li>
-<li>uni1EC6 (U+1EC6)</li>
-<li>Eogonek (U+0118)</li>
-<li>uni1E21 (U+1E21)</li>
-<li>Yacute.sc</li>
-<li>uni2469 (U+2469)</li>
-<li>uni2156 (U+2156)</li>
-<li>uni021E.sc</li>
-<li>uni1EF4.sc</li>
-<li>uni2464 (U+2464)</li>
-<li>Uhorn (U+01AF)</li>
-<li>eng (U+014B)</li>
-<li>Euro (U+20AC)</li>
-<li>Agrave (U+00C0)</li>
-<li>quotereversed (U+201B)</li>
-<li>umacron (U+016B)</li>
-<li>r (U+0072)</li>
-<li>uni00B9 (U+00B9)</li>
-<li>K (U+004B)</li>
-<li>yacute (U+00FD)</li>
-<li>uni01CD.sc</li>
-<li>braceright (U+007D)</li>
-<li>uni1EEC (U+1EEC)</li>
-<li>two.dnom</li>
-<li>ecaron (U+011B)</li>
-<li>uni1EE2.sc</li>
-<li>nine (U+0039)</li>
-<li>gdotaccent (U+0121)</li>
-<li>uni1EDE (U+1EDE)</li>
-<li>Lcaron.sc</li>
-<li>v (U+0076)</li>
-<li>zdotaccent (U+017C)</li>
-<li>.notdef</li>
-<li>uni1EEB (U+1EEB)</li>
-<li>uni1EB5 (U+1EB5)</li>
-<li>uni018F.sc</li>
-<li>V.sc</li>
-<li>AE (U+00C6)</li>
-<li>Wacute.sc</li>
-<li>uni1EE8 (U+1EE8)</li>
-<li>six.numr</li>
-<li>k (U+006B)</li>
-<li>oslash (U+00F8)</li>
-<li>asciicircum (U+005E)</li>
-<li>uni021B (U+021B)</li>
-<li>uni1EEE.sc</li>
-<li>Lacute (U+0139)</li>
-<li>uni1EC3 (U+1EC3)</li>
-<li>uni1EB4.sc</li>
-<li>uni01CD (U+01CD)</li>
-<li>D.sc</li>
-<li>Rcaron (U+0158)</li>
-<li>uni20A9 (U+20A9)</li>
-<li>uni0326 (U+0326)</li>
-<li>B (U+0042)</li>
-<li>uni1EE7 (U+1EE7)</li>
-<li>uni01EE (U+01EE)</li>
-<li>Wgrave.sc</li>
-<li>R.sc</li>
-<li>uni2159 (U+2159)</li>
-<li>germandbls (U+00DF)</li>
-<li>uni1EA8 (U+1EA8)</li>
-<li>uni2081 (U+2081)</li>
-<li>uni2157 (U+2157)</li>
-<li>uni2074 (U+2074)</li>
-<li>uni2116 (U+2116)</li>
-<li>uni1EDB (U+1EDB)</li>
-<li>Gcaron (U+01E6)</li>
-<li>uni1EA5 (U+1EA5)</li>
-<li>one.dnom</li>
-<li>sterling (U+00A3)</li>
-<li>uni02BB (U+02BB)</li>
-<li>seven (U+0037)</li>
-<li>ampersand (U+0026)</li>
-<li>aacute (U+00E1)</li>
-<li>uni0123 (U+0123)</li>
-<li>uogonek (U+0173)</li>
-<li>quoteleft (U+2018)</li>
-<li>uni0137 (U+0137)</li>
-<li>Z.sc</li>
-<li>uni2465 (U+2465)</li>
-<li>Ebreve (U+0114)</li>
-<li>five.tf</li>
-<li>h (U+0068)</li>
-<li>z (U+007A)</li>
-<li>uni2088 (U+2088)</li>
-<li>uni0122 (U+0122)</li>
-<li>uni1EA3 (U+1EA3)</li>
-<li>uni1E9E (U+1E9E)</li>
-<li>uni1EAA.sc</li>
-<li>one.numr</li>
-<li>uni0145.sc</li>
-<li>six.dnom</li>
-<li>uni01CE (U+01CE)</li>
-<li>uni1EC2 (U+1EC2)</li>
-<li>ecircumflex (U+00EA)</li>
-<li>asterisk (U+002A)</li>
-<li>Abreve (U+0102)</li>
-<li>uni0219 (U+0219)</li>
-<li>x (U+0078)</li>
-<li>a (U+0061)</li>
-<li>uni1EBA (U+1EBA)</li>
-<li>uni0218.sc</li>
-<li>uni2466 (U+2466)</li>
-<li>Thorn.sc</li>
-<li>uni2075 (U+2075)</li>
-<li>aring (U+00E5)</li>
-<li>semicolon (U+003B)</li>
-<li>uni1EA9 (U+1EA9)</li>
-<li>uni1EB9 (U+1EB9)</li>
-<li>Q.sc</li>
-<li>uni1EA8.sc</li>
-<li>Zdotaccent.sc</li>
-<li>Uhorn.sc</li>
-<li>Zacute.sc</li>
-<li>E (U+0045)</li>
-<li>Eacute (U+00C9)</li>
-<li>atilde (U+00E3)</li>
-<li>dcaron (U+010F)</li>
-<li>uni0145.loclMAH.sc</li>
-<li>Scedilla (U+015E)</li>
-<li>uni1EA0 (U+1EA0)</li>
-<li>uni1EEA (U+1EEA)</li>
-<li>eight (U+0038)</li>
-<li>D (U+0044)</li>
-<li>uni20A8 (U+20A8)</li>
-<li>uni03A9 (U+03A9)</li>
-<li>uni01E4.sc</li>
-<li>three (U+0033)</li>
-<li>OE (U+0152)</li>
-<li>uni1EAA (U+1EAA)</li>
-<li>adieresis (U+00E4)</li>
-<li>Ygrave (U+1EF2)</li>
-<li>L (U+004C)</li>
-<li>uni2463 (U+2463)</li>
-<li>braceleft (U+007B)</li>
-<li>uni2126.sc</li>
-<li>uni0327 (U+0327)</li>
-<li>uni1EE0.sc</li>
-<li>uni20B1 (U+20B1)</li>
-<li>uni1EB6 (U+1EB6)</li>
-<li>plusminus (U+00B1)</li>
-<li>n (U+006E)</li>
-<li>Wcircumflex (U+0174)</li>
-<li>uni1EB0.sc</li>
-<li>four.tf</li>
-<li>uni1EDD (U+1EDD)</li>
-<li>nine.tf</li>
-<li>uni01D8 (U+01D8)</li>
-<li>uni01D4 (U+01D4)</li>
-<li>Ydieresis.sc</li>
-<li>uni01B7 (U+01B7)</li>
-<li>Edieresis (U+00CB)</li>
-<li>uni01DA (U+01DA)</li>
-<li>ygrave (U+1EF3)</li>
-<li>less (U+003C)</li>
-<li>Ohorn.sc</li>
-<li>uni1EA6 (U+1EA6)</li>
-<li>five (U+0035)</li>
-<li>uni1EED (U+1EED)</li>
-<li>emacron (U+0113)</li>
-<li>wgrave (U+1E81)</li>
-<li>uni1EF6.sc</li>
-<li>iogonekdotless</li>
-<li>utilde (U+0169)</li>
-<li>uni013B (U+013B)</li>
-<li>Edotaccent (U+0116)</li>
-<li>f (U+0066)</li>
-<li>uni0157 (U+0157)</li>
-<li>uni1EAC.sc</li>
-<li>three.dnom</li>
-<li>w (U+0077)</li>
-<li>Lslash (U+0141)</li>
-<li>uni0394.sc</li>
-<li>Ldot (U+013F)</li>
-<li>uni1EB7 (U+1EB7)</li>
-<li>uni1EEE (U+1EEE)</li>
-<li>uni215A (U+215A)</li>
-<li>Ccedilla.sc</li>
-<li>Atilde.sc</li>
-<li>quotesinglbase (U+201A)</li>
-<li>Hbar (U+0126)</li>
-<li>cedilla (U+00B8)</li>
-<li>Tbar (U+0166)</li>
-<li>uhorn (U+01B0)</li>
-<li>uni03A9.sc</li>
-<li>uni2113.sc</li>
-<li>nacute (U+0144)</li>
-<li>wdieresis (U+1E85)</li>
-<li>florin (U+0192)</li>
-<li>uni1EE9 (U+1EE9)</li>
-<li>Ycircumflex (U+0176)</li>
-<li>eth (U+00F0)</li>
-<li>greater (U+003E)</li>
-<li>seveneighths (U+215E)</li>
-<li>uhungarumlaut (U+0171)</li>
-<li>greaterequal (U+2265)</li>
-<li>uni20B4 (U+20B4)</li>
-<li>colonmonetary (U+20A1)</li>
-<li>Hcircumflex (U+0124)</li>
-<li>uni1EDC.sc</li>
-<li>Lcaron (U+013D)</li>
-<li>uring (U+016F)</li>
-<li>uni021F (U+021F)</li>
-<li>wacute (U+1E83)</li>
-<li>Dcaron.sc</li>
-<li>OE.sc</li>
-<li>uni2154 (U+2154)</li>
-<li>uni0145.loclMAH</li>
-<li>uni20B2 (U+20B2)</li>
-<li>ohorn (U+01A1)</li>
-<li>Hbar.sc</li>
-<li>uni2089 (U+2089)</li>
-<li>uni02BC (U+02BC)</li>
-<li>Uogonek (U+0172)</li>
-<li>uni1EA1 (U+1EA1)</li>
-<li>ebreve (U+0115)</li>
-<li>Rcaron.sc</li>
-<li>uni1EBE (U+1EBE)</li>
-<li>racute (U+0155)</li>
-<li>uni1EB4 (U+1EB4)</li>
-<li>Z (U+005A)</li>
-<li>Eth.sc</li>
-<li>A.sc</li>
-<li>oe (U+0153)</li>
-<li>rcaron (U+0159)</li>
-<li>four.numr</li>
-<li>uni0312 (U+0312)</li>
-<li>Ygrave.sc</li>
-<li>five.dnom</li>
-<li>uni1EF4 (U+1EF4)</li>
-<li>ordfeminine (U+00AA)</li>
-<li>threequarters (U+00BE)</li>
-<li>uni1EB6.sc</li>
-<li>uni1EB8 (U+1EB8)</li>
-<li>uni1EC5 (U+1EC5)</li>
-<li>P (U+0050)</li>
-<li>Lslash.sc</li>
-<li>uni1E9E.sc</li>
-<li>Wdieresis.sc</li>
-<li>Adieresis (U+00C4)</li>
-<li>uni1EE5 (U+1EE5)</li>
-<li>uni1EE8.sc</li>
-<li>edieresis (U+00EB)</li>
-<li>uni03BC (U+03BC)</li>
-<li>uni20BD (U+20BD)</li>
-<li>uni1EBB (U+1EBB)</li>
-<li>Ydieresis (U+0178)</li>
-<li>uni1EA2.sc</li>
-<li>gbreve (U+011F)</li>
-<li>three.numr</li>
-<li>uni2126 (U+2126)</li>
-<li>four.dnom</li>
-<li>five.numr</li>
-<li>uni20B9 (U+20B9)</li>
-<li>Wcircumflex.sc</li>
-<li>uni0326.loclMAH</li>
-<li>Dcroat.sc</li>
-<li>uni01E4 (U+01E4)</li>
-<li>uni1EE1 (U+1EE1)</li>
-<li>Aring.sc</li>
-<li>uni1EEA.sc</li>
-<li>Scedilla.sc</li>
-<li>uni0122.sc</li>
-<li>uni0163 (U+0163)</li>
-<li>quoteright (U+2019)</li>
-<li>Oslashacute.sc</li>
-<li>ydieresis (U+00FF)</li>
-<li>uniF8FF (U+F8FF)</li>
-<li>infinity (U+221E)</li>
-<li>Egrave (U+00C8)</li>
-<li>q (U+0071)</li>
-<li>A (U+0041)</li>
-<li>uni01EE.sc</li>
-<li>uni01D6 (U+01D6)</li>
-<li>ycircumflex (U+0177)</li>
-<li>uni1EC4 (U+1EC4)</li>
-<li>plus (U+002B)</li>
-<li>Iogonek.sc</li>
-<li>Eng.sc</li>
-<li>V (U+0056)</li>
-<li>zero.zero</li>
-<li>uni021A (U+021A)</li>
-<li>Aring (U+00C5)</li>
-<li>L.sc</li>
-<li>tbar (U+0167)</li>
-<li>cent (U+00A2)</li>
-<li>N (U+004E)</li>
-<li>tcaron (U+0165)</li>
-<li>uni1EE2 (U+1EE2)</li>
-<li>uni013B.sc</li>
-<li>uni013C (U+013C)</li>
-<li>y (U+0079)</li>
-<li>M.sc</li>
-<li>aogonek (U+0105)</li>
-<li>one (U+0031)</li>
-<li>Gbreve (U+011E)</li>
-<li>Zcaron (U+017D)</li>
-<li>Dcaron (U+010E)</li>
-<li>Racute.sc</li>
-<li>uni2153 (U+2153)</li>
-<li>Ohorn (U+01A0)</li>
-<li>paragraph (U+00B6)</li>
-<li>section (U+00A7)</li>
-<li>lslash (U+0142)</li>
-<li>uni013B.loclMAH</li>
-<li>uni1EB2.sc</li>
-<li>uni0218 (U+0218)</li>
-<li>ntilde (U+00F1)</li>
-<li>Dcroat (U+0110)</li>
-<li>uni201F (U+201F)</li>
-<li>trademark (U+2122)</li>
-<li>hcircumflex (U+0125)</li>
-<li>uni1EF1 (U+1EF1)</li>
-<li>uni021A.sc</li>
-<li>dagger (U+2020)</li>
-<li>d (U+0064)</li>
-<li>uni1EEC.sc</li>
-<li>uni1EDA.sc</li>
-<li>onequarter (U+00BC)</li>
-<li>at.case</li>
-<li>uni1EAF (U+1EAF)</li>
-<li>uni20BE (U+20BE)</li>
-<li>uni013B.loclMAH.sc</li>
-<li>lessequal (U+2264)</li>
-<li>uni1EA6.sc</li>
-<li>uni2462 (U+2462)</li>
-<li>Ldot.sc</li>
-<li>Amacron (U+0100)</li>
-<li>fiveeighths (U+215D)</li>
-<li>Racute (U+0154)</li>
-<li>Zacute (U+0179)</li>
-<li>yen (U+00A5)</li>
-<li>product (U+220F)</li>
-<li>dong (U+20AB)</li>
-<li>m (U+006D)</li>
-<li>P.sc</li>
-<li>eight.tf</li>
-<li>Gdotaccent (U+0120)</li>
-<li>uni1E20 (U+1E20)</li>
-<li>H (U+0048)</li>
-<li>uni0136 (U+0136)</li>
-<li>uni1EAD (U+1EAD)</li>
-<li>Aogonek.sc</li>
-<li>F (U+0046)</li>
-<li>eight.numr</li>
-<li>uni0162.sc</li>
-<li>four (U+0034)</li>
-<li>uni20BF (U+20BF)</li>
-<li>two (U+0032)</li>
-<li>uni2083 (U+2083)</li>
-<li>uni1EC1 (U+1EC1)</li>
-<li>uni20AE (U+20AE)</li>
-<li>Adieresis.sc</li>
-<li>Lacute.sc</li>
-<li>uni1EAE (U+1EAE)</li>
-<li>Ecaron (U+011A)</li>
-<li>uni2158 (U+2158)</li>
-<li>uni1EAC (U+1EAC)</li>
-<li>uni1EAB (U+1EAB)</li>
-<li>uni1EF5 (U+1EF5)</li>
-<li>uni1EDF (U+1EDF)</li>
-<li>Amacron.sc</li>
-<li>Ycircumflex.sc</li>
-<li>Ntilde (U+00D1)</li>
-<li>estimated (U+212E)</li>
-<li>uni1EF0 (U+1EF0)</li>
-<li>udieresis (U+00FC)</li>
-<li>Oslash.sc</li>
-<li>uni1EF6 (U+1EF6)</li>
-<li>onehalf (U+00BD)</li>
-<li>Tbar.sc</li>
-<li>Nacute (U+0143)</li>
-<li>uni20BC (U+20BC)</li>
-<li>Eth (U+00D0)</li>
-<li>agrave (U+00E0)</li>
-<li>quotedblright (U+201D)</li>
-<li>currency (U+00A4)</li>
-<li>uni1EE0 (U+1EE0)</li>
-<li>amacron (U+0101)</li>
-<li>uni1EDE.sc</li>
-<li>uni20BA (U+20BA)</li>
-<li>uni2078 (U+2078)</li>
-<li>one.tf</li>
-<li>Aacute (U+00C1)</li>
-<li>Thorn (U+00DE)</li>
-<li>R (U+0052)</li>
-<li>Y (U+0059)</li>
-<li>hbar (U+0127)</li>
-<li>ugrave (U+00F9)</li>
-<li>uni0145 (U+0145)</li>
-<li>uni1EEF (U+1EEF)</li>
-<li>quotedblbase (U+201E)</li>
 <li>Mu.sc</li>
-<li>Ncaron.sc</li>
-<li>Emacron (U+0112)</li>
-<li>Wgrave (U+1E80)</li>
-<li>Nacute.sc</li>
-<li>uni1EA7 (U+1EA7)</li>
-<li>seven.dnom</li>
-<li>florin.sc</li>
-<li>uni1EC0 (U+1EC0)</li>
-<li>K.sc</li>
-<li>Mu (U+039C)</li>
-<li>uni1EF7 (U+1EF7)</li>
-<li>uni1EDA (U+1EDA)</li>
-<li>Zdotaccent (U+017B)</li>
-<li>uni1EA2 (U+1EA2)</li>
-<li>uni1EF9 (U+1EF9)</li>
-<li>seven.numr</li>
-<li>Eng (U+014A)</li>
-<li>Iogonek (U+012E)</li>
-<li>pi (U+03C0)</li>
-<li>uni0259 (U+0259)</li>
-<li>quotedblleft (U+201C)</li>
-<li>oslashacute (U+01FF)</li>
-<li>uni01DC (U+01DC)</li>
-<li>zacute (U+017A)</li>
-<li>e (U+0065)</li>
-<li>Abreve.sc</li>
-<li>dollar (U+0024)</li>
+<li>asterisk (U+002A)</li>
 <li>ubreve (U+016D)</li>
-<li>Eogonek.sc</li>
-<li>eight.dnom</li>
-<li>gcircumflex (U+011D)</li>
-<li>dcroat (U+0111)</li>
-<li>nine.numr</li>
-<li>ucircumflex (U+00FB)</li>
-<li>Q (U+0051)</li>
-<li>Wdieresis (U+1E84)</li>
-<li>uni0156.sc</li>
-<li>two.numr</li>
-<li>braceright.case</li>
-<li>uni2113 (U+2113)</li>
-<li>uni2077 (U+2077)</li>
-<li>t (U+0074)</li>
-<li>uni2086 (U+2086)</li>
-<li>g (U+0067)</li>
-<li>uni1EDC (U+1EDC)</li>
-<li>p (U+0070)</li>
-<li>uni1EF0.sc</li>
-<li>uni01E8.sc</li>
-<li>Y.sc</li>
-<li>uni2082 (U+2082)</li>
-<li>uni20B5 (U+20B5)</li>
-<li>ccedilla (U+00E7)</li>
-<li>Uogonek.sc</li>
-<li>uni013C.loclMAH</li>
-<li>uni0E3F (U+0E3F)</li>
-<li>Ccedilla (U+00C7)</li>
-<li>partialdiff (U+2202)</li>
-<li>uni00B3 (U+00B3)</li>
-<li>Yacute (U+00DD)</li>
-<li>Agrave.sc</li>
-<li>uni2087 (U+2087)</li>
-<li>uni00B5 (U+00B5)</li>
+<li>uni1EDB (U+1EDB)</li>
+<li>Dcroat.sc</li>
+<li>Acircumflex (U+00C2)</li>
+<li>Scedilla.sc</li>
+<li>Mu (U+039C)</li>
+<li>Edotaccent (U+0116)</li>
+<li>Hcircumflex (U+0124)</li>
 <li>uni1EB3 (U+1EB3)</li>
+<li>uni2088 (U+2088)</li>
+<li>uni1EDD (U+1EDD)</li>
+<li>uni1EC7 (U+1EC7)</li>
+<li>five.dnom</li>
+<li>uni201F (U+201F)</li>
+<li>uni1EDA (U+1EDA)</li>
+<li>estimated (U+212E)</li>
+<li>nine.dnom</li>
+<li>uni01E5 (U+01E5)</li>
+<li>five.tf</li>
+<li>uni00B9 (U+00B9)</li>
+<li>agrave (U+00E0)</li>
+<li>notequal (U+2260)</li>
+<li>uni01DA (U+01DA)</li>
+<li>amacron (U+0101)</li>
+<li>Edieresis (U+00CB)</li>
+<li>uni2079 (U+2079)</li>
+<li>uni1EB6 (U+1EB6)</li>
+<li>eight (U+0038)</li>
+<li>uni0156.sc</li>
+<li>uni0292 (U+0292)</li>
+<li>uni1EF7 (U+1EF7)</li>
+<li>uni1EEE.sc</li>
+<li>semicolon.case</li>
+<li>Lacute.sc</li>
+<li>ncaron (U+0148)</li>
+<li>A (U+0041)</li>
+<li>dcroat (U+0111)</li>
+<li>uni1EC2.sc</li>
+<li>uni1EE0.sc</li>
+<li>uni1EAC.sc</li>
+<li>Dcroat (U+0110)</li>
+<li>Zdotaccent.sc</li>
+<li>comma (U+002C)</li>
+<li>eng (U+014B)</li>
+<li>zacute (U+017A)</li>
 <li>acircumflex (U+00E2)</li>
+<li>three.numr</li>
+<li>Egrave (U+00C8)</li>
+<li>lslash (U+0142)</li>
+<li>Ygrave (U+1EF2)</li>
+<li>nacute (U+0144)</li>
+<li>uni1EA9 (U+1EA9)</li>
+<li>uni018F.sc</li>
+<li>uni1EDC (U+1EDC)</li>
+<li>uni2153 (U+2153)</li>
+<li>zero.zero</li>
+<li>uogonek (U+0173)</li>
+<li>Agrave.sc</li>
+<li>uni1EB8.sc</li>
+<li>Ldot.sc</li>
+<li>Uogonek.sc</li>
+<li>m (U+006D)</li>
+<li>uni1EEC (U+1EEC)</li>
+<li>Ycircumflex.sc</li>
+<li>uni2159 (U+2159)</li>
+<li>uni0156 (U+0156)</li>
+<li>M (U+004D)</li>
+<li>Ncaron.sc</li>
+<li>uni2078 (U+2078)</li>
+<li>Wdieresis (U+1E84)</li>
+<li>four.dnom</li>
+<li>iogonekdotless</li>
+<li>uni01D8 (U+01D8)</li>
+<li>braceright.case</li>
+<li>Hbar (U+0126)</li>
+<li>uni0394 (U+0394)</li>
+<li>Aring.sc</li>
+<li>uni0219 (U+0219)</li>
+<li>at.case</li>
+<li>uni20BA (U+20BA)</li>
+<li>atilde (U+00E3)</li>
+<li>eight.numr</li>
+<li>uni0146 (U+0146)</li>
+<li>uni1EF1 (U+1EF1)</li>
+<li>H.sc</li>
+<li>uni1EB4 (U+1EB4)</li>
+<li>Pi.sc</li>
+<li>uni2154 (U+2154)</li>
+<li>uni1EEA (U+1EEA)</li>
+<li>paragraph (U+00B6)</li>
+<li>uni20B1 (U+20B1)</li>
+<li>Edotaccent.sc</li>
+<li>uni1EBE (U+1EBE)</li>
+<li>uni1EDE.sc</li>
+<li>D.sc</li>
+<li>braceright (U+007D)</li>
+<li>uni20B5 (U+20B5)</li>
+<li>thorn (U+00FE)</li>
+<li>uni1EE5 (U+1EE5)</li>
+<li>uni1EA0.sc</li>
+<li>Ecaron.sc</li>
+<li>u (U+0075)</li>
+<li>Nacute (U+0143)</li>
+<li>uni1EE2.sc</li>
+<li>q (U+0071)</li>
+<li>Hcircumflex.sc</li>
+<li>z (U+007A)</li>
+<li>braceleft (U+007B)</li>
+<li>Oslashacute.sc</li>
+<li>ccedilla (U+00E7)</li>
+<li>eight.tf</li>
+<li>threeeighths (U+215C)</li>
+<li>uni2113.sc</li>
+<li>uni0312 (U+0312)</li>
+<li>Gcaron (U+01E6)</li>
+<li>uni1EC3 (U+1EC3)</li>
+<li>Zacute.sc</li>
+<li>Racute.sc</li>
+<li>Yacute.sc</li>
+<li>one.dnom</li>
+<li>four.numr</li>
+<li>hcircumflex (U+0125)</li>
+<li>uni20A8 (U+20A8)</li>
+<li>uni1EE8 (U+1EE8)</li>
+<li>udieresis (U+00FC)</li>
+<li>cedilla (U+00B8)</li>
+<li>uni01EF (U+01EF)</li>
+<li>umacron (U+016B)</li>
+<li>uni013B (U+013B)</li>
+<li>uni013C (U+013C)</li>
+<li>Wacute (U+1E82)</li>
+<li>ugrave (U+00F9)</li>
+<li>uni1EA8 (U+1EA8)</li>
+<li>uni1EAA.sc</li>
+<li>Ohorn (U+01A0)</li>
+<li>uni01EE.sc</li>
+<li>uni2084 (U+2084)</li>
+<li>uni1EA5 (U+1EA5)</li>
+<li>uni1EDE (U+1EDE)</li>
+<li>Tbar (U+0166)</li>
+<li>uhungarumlaut (U+0171)</li>
+<li>uni01CD.sc</li>
+<li>Aogonek.sc</li>
+<li>three.tf</li>
+<li>uni20A6 (U+20A6)</li>
+<li>egrave (U+00E8)</li>
+<li>seven (U+0037)</li>
+<li>quotedblleft (U+201C)</li>
+<li>uni1EB8 (U+1EB8)</li>
+<li>racute (U+0155)</li>
+<li>uni1EB0 (U+1EB0)</li>
+<li>Y (U+0059)</li>
+<li>uni20AE (U+20AE)</li>
+<li>Uhorn.sc</li>
+<li>uni1EB0.sc</li>
+<li>adieresis (U+00E4)</li>
+<li>B (U+0042)</li>
+<li>quoteleft (U+2018)</li>
+<li>Abreve.sc</li>
+<li>zdotaccent (U+017C)</li>
+<li>uni01D4 (U+01D4)</li>
+<li>uni1EAA (U+1EAA)</li>
+<li>tbar (U+0167)</li>
+<li>G.sc</li>
+<li>uni2086 (U+2086)</li>
+<li>uni01DC (U+01DC)</li>
+<li>uni1EB6.sc</li>
+<li>Wdieresis.sc</li>
+<li>W.sc</li>
+<li>plus (U+002B)</li>
+<li>Dcaron.sc</li>
+<li>six (U+0036)</li>
+<li>uni1EED (U+1EED)</li>
+<li>uni1EF5 (U+1EF5)</li>
+<li>aring (U+00E5)</li>
+<li>uni1EF6 (U+1EF6)</li>
+<li>uni2158 (U+2158)</li>
+<li>uni0163 (U+0163)</li>
+<li>F.sc</li>
+<li>greaterequal (U+2265)</li>
+<li>aacute (U+00E1)</li>
+<li>uni1EC0 (U+1EC0)</li>
+<li>Oslash (U+00D8)</li>
+<li>Tbar.sc</li>
+<li>Aacute (U+00C1)</li>
+<li>Adieresis (U+00C4)</li>
+<li>germandbls (U+00DF)</li>
+<li>Dcaron (U+010E)</li>
+<li>uni2156 (U+2156)</li>
+<li>Euro (U+20AC)</li>
+<li>uni2074 (U+2074)</li>
+<li>w (U+0077)</li>
+<li>uni0145.loclMAH</li>
+<li>uni20BF (U+20BF)</li>
+<li>uring (U+016F)</li>
+<li>dagger (U+2020)</li>
+<li>ycircumflex (U+0177)</li>
+<li>Nacute.sc</li>
+<li>uni02BD (U+02BD)</li>
+<li>Lacute (U+0139)</li>
+<li>uni20BD (U+20BD)</li>
+<li>trademark (U+2122)</li>
+<li>uni1EBA.sc</li>
+<li>Scedilla (U+015E)</li>
+<li>five (U+0035)</li>
+<li>r (U+0072)</li>
+<li>uni1EF9 (U+1EF9)</li>
+<li>nine (U+0039)</li>
+<li>Emacron (U+0112)</li>
+<li>uni2155 (U+2155)</li>
+<li>uni20A9 (U+20A9)</li>
+<li>uni1E9E (U+1E9E)</li>
+<li>infinity (U+221E)</li>
+<li>rcaron (U+0159)</li>
+<li>B.sc</li>
+<li>uni1EF8.sc</li>
+<li>uni2468 (U+2468)</li>
+<li>AE (U+00C6)</li>
+<li>uni1EAE (U+1EAE)</li>
+<li>Atilde (U+00C3)</li>
+<li>h (U+0068)</li>
+<li>oslashacute (U+01FF)</li>
+<li>Eth (U+00D0)</li>
+<li>uni2460 (U+2460)</li>
+<li>uni01CE (U+01CE)</li>
+<li>six.dnom</li>
+<li>emacron (U+0113)</li>
+<li>six.numr</li>
+<li>uni1EA6 (U+1EA6)</li>
+<li>yacute (U+00FD)</li>
+<li>onequarter (U+00BC)</li>
+<li>asciicircum (U+005E)</li>
+<li>uni013C.loclMAH</li>
+<li>abreve (U+0103)</li>
+<li>uni1E21 (U+1E21)</li>
+<li>gdotaccent (U+0121)</li>
+<li>g (U+0067)</li>
+<li>hbar (U+0127)</li>
+<li>tcaron (U+0165)</li>
+<li>wcircumflex (U+0175)</li>
+<li>uni03A9 (U+03A9)</li>
+<li>two.tf</li>
+<li>uni20B9 (U+20B9)</li>
+<li>edieresis (U+00EB)</li>
+<li>braceleft.case</li>
+<li>ohorn (U+01A1)</li>
+<li>florin (U+0192)</li>
+<li>uni2075 (U+2075)</li>
+<li>aogonek (U+0105)</li>
+<li>y (U+0079)</li>
+<li>b (U+0062)</li>
+<li>Gbreve.sc</li>
+<li>G (U+0047)</li>
+<li>uni20B4 (U+20B4)</li>
+<li>V.sc</li>
+<li>uni018F (U+018F)</li>
+<li>Zcaron.sc</li>
+<li>uni1EAE.sc</li>
+<li>uni1EB2 (U+1EB2)</li>
+<li>uni1EC6.sc</li>
+<li>uni1EAC (U+1EAC)</li>
+<li>W (U+0057)</li>
+<li>uni01E8 (U+01E8)</li>
+<li>eogonek (U+0119)</li>
+<li>Eth.sc</li>
+<li>Aogonek (U+0104)</li>
+<li>uni0145 (U+0145)</li>
+<li>five.numr</li>
+<li>uni2087 (U+2087)</li>
+<li>Eng.sc</li>
+<li>uni2082 (U+2082)</li>
+<li>two.dnom</li>
+<li>Wcircumflex (U+0174)</li>
+<li>uni1EA7 (U+1EA7)</li>
+<li>uni1EBD (U+1EBD)</li>
+<li>quoteright (U+2019)</li>
+<li>uni1EF4 (U+1EF4)</li>
+<li>Eogonek (U+0118)</li>
+<li>uni1EC5 (U+1EC5)</li>
+<li>uni1EBA (U+1EBA)</li>
+<li>Wacute.sc</li>
+<li>florin.sc</li>
+<li>quotesinglbase (U+201A)</li>
+<li>ampersand (U+0026)</li>
+<li>greater (U+003E)</li>
+<li>seven.tf</li>
+<li>threequarters (U+00BE)</li>
+<li>Wgrave.sc</li>
+<li>Ydieresis.sc</li>
+<li>uni1EF0.sc</li>
+<li>uni01CD (U+01CD)</li>
+<li>uni00B3 (U+00B3)</li>
+<li>Ycircumflex (U+0176)</li>
+<li>colonmonetary (U+20A1)</li>
+<li>Ohorn.sc</li>
+<li>uni1EA3 (U+1EA3)</li>
+<li>uni02BC (U+02BC)</li>
+<li>uni20BE (U+20BE)</li>
+<li>uni01E9 (U+01E9)</li>
+<li>uni1EC2 (U+1EC2)</li>
+<li>uni1EA2 (U+1EA2)</li>
+<li>n (U+006E)</li>
+<li>Gdotaccent.sc</li>
+<li>uni01E8.sc</li>
+<li>X (U+0058)</li>
+<li>uni1EC0.sc</li>
+<li>Rcaron.sc</li>
+<li>uni1EA4 (U+1EA4)</li>
+<li>N (U+004E)</li>
+<li>wacute (U+1E83)</li>
+<li>uni0136 (U+0136)</li>
+<li>uni0259 (U+0259)</li>
+<li>semicolon (U+003B)</li>
+<li>uni1EB2.sc</li>
+<li>edotaccent (U+0117)</li>
+<li>summation (U+2211)</li>
+<li>uni0326.loclMAH</li>
+<li>eight.dnom</li>
+<li>utilde (U+0169)</li>
+<li>uni1EA0 (U+1EA0)</li>
+<li>P (U+0050)</li>
+<li>uni03A9.sc</li>
+<li>uni215A (U+215A)</li>
+<li>uni1EDC.sc</li>
+<li>uni2076 (U+2076)</li>
+<li>uni2077 (U+2077)</li>
+<li>uni0E3F (U+0E3F)</li>
+<li>Z (U+005A)</li>
+<li>ebreve (U+0115)</li>
+<li>Ecircumflex.sc</li>
+<li>Emacron.sc</li>
+<li>Eacute (U+00C9)</li>
+<li>uni1EB9 (U+1EB9)</li>
+<li>wdieresis (U+1E85)</li>
+<li>D (U+0044)</li>
+<li>.notdef</li>
+<li>Agrave (U+00C0)</li>
+<li>uni0123 (U+0123)</li>
+<li>uni1EEF (U+1EEF)</li>
+<li>uni1EBB (U+1EBB)</li>
+<li>uni1EE8.sc</li>
+<li>one.tf</li>
+<li>uni2462 (U+2462)</li>
+<li>quotedblright (U+201D)</li>
+<li>ordfeminine (U+00AA)</li>
+<li>uni20AD (U+20AD)</li>
+<li>sterling (U+00A3)</li>
+<li>uni021A (U+021A)</li>
+<li>Eng (U+014A)</li>
+<li>Lslash (U+0141)</li>
+<li>uni1EA1 (U+1EA1)</li>
+<li>K (U+004B)</li>
+<li>eacute (U+00E9)</li>
+<li>dollar (U+0024)</li>
+<li>uni1EBC (U+1EBC)</li>
+<li>Ccedilla (U+00C7)</li>
+<li>uni1EB5 (U+1EB5)</li>
+<li>uni1EEC.sc</li>
+<li>P.sc</li>
+<li>zero.zero.tf</li>
+<li>uni1EF0 (U+1EF0)</li>
+<li>p (U+0070)</li>
+<li>e (U+0065)</li>
+<li>uni1EC6 (U+1EC6)</li>
+<li>uni01E4.sc</li>
+<li>Uogonek (U+0172)</li>
+<li>ae (U+00E6)</li>
+<li>OE (U+0152)</li>
+<li>Amacron (U+0100)</li>
+<li>uacute (U+00FA)</li>
+<li>yen (U+00A5)</li>
+<li>Aring (U+00C5)</li>
+<li>uni0157 (U+0157)</li>
+<li>uni2465 (U+2465)</li>
+<li>uni2126.sc</li>
+<li>Oslash.sc</li>
+<li>uni0122 (U+0122)</li>
+<li>gcaron (U+01E7)</li>
+<li>uni0162 (U+0162)</li>
+<li>Ntilde (U+00D1)</li>
+<li>a (U+0061)</li>
+<li>uni1EAD (U+1EAD)</li>
+<li>Gcircumflex (U+011C)</li>
+<li>uni2461 (U+2461)</li>
+<li>A.sc</li>
+<li>uni0136.sc</li>
+<li>uni1E9E.sc</li>
+<li>t (U+0074)</li>
+<li>uni2116 (U+2116)</li>
+<li>Z.sc</li>
+<li>ucircumflex (U+00FB)</li>
+<li>uni2126 (U+2126)</li>
+<li>uni021E (U+021E)</li>
+<li>Gdotaccent (U+0120)</li>
+<li>wgrave (U+1E81)</li>
+<li>Atilde.sc</li>
+<li>uni00B5 (U+00B5)</li>
+<li>multiply (U+00D7)</li>
+<li>ntilde (U+00F1)</li>
+<li>v (U+0076)</li>
+<li>Uhorn (U+01AF)</li>
+<li>uni1EB4.sc</li>
+<li>uni1E20 (U+1E20)</li>
+<li>Amacron.sc</li>
+<li>three (U+0033)</li>
+<li>four.tf</li>
+<li>plusminus (U+00B1)</li>
+<li>uni1EBE.sc</li>
+<li>uni03BC (U+03BC)</li>
+<li>six.tf</li>
+<li>OE.sc</li>
+<li>Rcaron (U+0158)</li>
+<li>uni0394.sc</li>
+<li>section (U+00A7)</li>
+<li>V (U+0056)</li>
+<li>uni0146.loclMAH</li>
+<li>pi (U+03C0)</li>
+<li>seven.numr</li>
+<li>Q (U+0051)</li>
+<li>Ebreve.sc</li>
+<li>lessequal (U+2264)</li>
+<li>uni1EE0 (U+1EE0)</li>
+<li>F (U+0046)</li>
+<li>uni1EC4.sc</li>
+<li>K.sc</li>
+<li>Yacute (U+00DD)</li>
+<li>uni2464 (U+2464)</li>
+<li>Gbreve (U+011E)</li>
+<li>uni1EAF (U+1EAF)</li>
+<li>less (U+003C)</li>
+<li>M.sc</li>
+<li>uni021B (U+021B)</li>
+<li>Lcaron (U+013D)</li>
+<li>four (U+0034)</li>
+<li>f (U+0066)</li>
+<li>Gcircumflex.sc</li>
+<li>uni013B.sc</li>
+<li>iogonek (U+012F)</li>
+<li>one.numr</li>
+<li>uni2113 (U+2113)</li>
+<li>Ygrave.sc</li>
+<li>uni1EC1 (U+1EC1)</li>
+<li>uni1EA8.sc</li>
+<li>Ccedilla.sc</li>
+<li>uni1EA4.sc</li>
+<li>Zcaron (U+017D)</li>
+<li>uni1EE1 (U+1EE1)</li>
+<li>Ntilde.sc</li>
+<li>uni0218.sc</li>
+<li>L.sc</li>
+<li>uni1EB7 (U+1EB7)</li>
+<li>two.numr</li>
+<li>uni2083 (U+2083)</li>
+<li>daggerdbl (U+2021)</li>
+<li>Wcircumflex.sc</li>
+<li>uni0326 (U+0326)</li>
+<li>uni1EF6.sc</li>
+<li>uni0137 (U+0137)</li>
+<li>uni0122.sc</li>
+<li>uni1EA6.sc</li>
+<li>uni01D6 (U+01D6)</li>
+<li>uni01B7.sc</li>
+<li>uni1EB1 (U+1EB1)</li>
+<li>X.sc</li>
+<li>gcircumflex (U+011D)</li>
+<li>dcaron (U+010F)</li>
+<li>Egrave.sc</li>
+<li>uni01E4 (U+01E4)</li>
+<li>seveneighths (U+215E)</li>
+<li>uni0327 (U+0327)</li>
+<li>uni1EDF (U+1EDF)</li>
+<li>Hbar.sc</li>
+<li>uni021F (U+021F)</li>
+<li>Lslash.sc</li>
+<li>oe (U+0153)</li>
+<li>Q.sc</li>
+<li>gbreve (U+011F)</li>
+<li>uni021A.sc</li>
+<li>uni1EEB (U+1EEB)</li>
+<li>Acircumflex.sc</li>
+<li>uni01B7 (U+01B7)</li>
+<li>uni1EEA.sc</li>
+<li>Ecaron (U+011A)</li>
+<li>uni1EEE (U+1EEE)</li>
+<li>currency (U+00A4)</li>
+<li>uni1EF4.sc</li>
+<li>uni1EBC.sc</li>
+<li>uni20BC (U+20BC)</li>
+<li>Eacute.sc</li>
+<li>x (U+0078)</li>
+<li>Lcaron.sc</li>
+<li>R.sc</li>
+<li>Pi (U+03A0)</li>
+<li>seven.dnom</li>
+<li>uni2157 (U+2157)</li>
+<li>logicalnot (U+00AC)</li>
+<li>one (U+0031)</li>
+<li>H (U+0048)</li>
+<li>Wgrave (U+1E80)</li>
+<li>oneeighth (U+215B)</li>
+<li>uni0162.sc</li>
+<li>E.sc</li>
+<li>numbersign (U+0023)</li>
+<li>uni1EF8 (U+1EF8)</li>
+<li>uni0145.sc</li>
+<li>oslash (U+00F8)</li>
+<li>at (U+0040)</li>
+<li>uni2089 (U+2089)</li>
+<li>Ydieresis (U+0178)</li>
+<li>Zdotaccent (U+017B)</li>
+<li>Ncaron (U+0147)</li>
+<li>uni013B.loclMAH.sc</li>
+<li>Zacute (U+0179)</li>
+<li>ygrave (U+1EF3)</li>
+<li>product (U+220F)</li>
+<li>uni1EAB (U+1EAB)</li>
+<li>Ebreve (U+0114)</li>
+<li>d (U+0064)</li>
+<li>uni02BB (U+02BB)</li>
+<li>uni1EE9 (U+1EE9)</li>
+<li>uni1E20.sc</li>
+<li>ecircumflex (U+00EA)</li>
+<li>uni1EC4 (U+1EC4)</li>
+<li>scedilla (U+015F)</li>
+<li>zcaron (U+017E)</li>
+<li>Ecircumflex (U+00CA)</li>
+<li>uni1EE7 (U+1EE7)</li>
+<li>quotedblbase (U+201E)</li>
+<li>E (U+0045)</li>
+<li>Ldot (U+013F)</li>
+<li>three.dnom</li>
+<li>nine.numr</li>
+<li>uni0218 (U+0218)</li>
+<li>Aacute.sc</li>
+<li>uhorn (U+01B0)</li>
+<li>quotereversed (U+201B)</li>
+<li>eth (U+00F0)</li>
+<li>cent (U+00A2)</li>
+<li>Y.sc</li>
+<li>uni0145.loclMAH.sc</li>
+<li>k (U+006B)</li>
+<li>two (U+0032)</li>
+<li>partialdiff (U+2202)</li>
+<li>dong (U+20AB)</li>
+<li>Adieresis.sc</li>
+<li>uni2085 (U+2085)</li>
+<li>Oslashacute (U+01FE)</li>
+<li>uni2463 (U+2463)</li>
+<li>lozenge (U+25CA)</li>
+<li>radical (U+221A)</li>
+<li>Iogonek.sc</li>
+<li>uni01EE (U+01EE)</li>
+<li>uni1EDA.sc</li>
+<li>uni1EA2.sc</li>
+<li>uni2206 (U+2206)</li>
+<li>ydieresis (U+00FF)</li>
+<li>Edieresis.sc</li>
+<li>Abreve (U+0102)</li>
+<li>ecaron (U+011B)</li>
+<li>Thorn.sc</li>
+<li>Eogonek.sc</li>
+<li>Gcaron.sc</li>
+<li>uni021E.sc</li>
+<li>uni1EE2 (U+1EE2)</li>
+<li>fiveeighths (U+215D)</li>
+<li>uni2469 (U+2469)</li>
+<li>uniF8FF (U+F8FF)</li>
+<li>uni013B.loclMAH</li>
+<li>R (U+0052)</li>
+<li>uni00B2 (U+00B2)</li>
+<li>Racute (U+0154)</li>
+<li>onehalf (U+00BD)</li>
+<li>uni2081 (U+2081)</li>
+<li>N.sc</li>
+<li>AE.sc</li>
+<li>nine.tf</li>
+<li>Thorn (U+00DE)</li>
+<li>uni1EE3 (U+1EE3)</li>
+<li>uni2466 (U+2466)</li>
+<li>Iogonek (U+012E)</li>
+<li>L (U+004C)</li>
+<li>uni20B2 (U+20B2)</li>
+<li>uni1EBF (U+1EBF)</li>
 </ul>
                                 
                                 
@@ -1114,25 +1253,25 @@ immediately.
                                 
                                     <p>fonts/variable/Siglo[wght].ttf: The following codepoints supported by the font are not covered by any subsets defined in the font's metadata file, and will never be served. You can solve this by either manually adding additional subset declarations to METADATA.pb, or by editing the glyphset definitions.</p>
 <ul>
-<li>U+02D8 BREVE: try adding one of: yi, canadian-aboriginal</li>
+<li>U+02D8 BREVE: try adding one of: canadian-aboriginal, yi</li>
 <li>U+02D9 DOT ABOVE: try adding one of: canadian-aboriginal, yi</li>
-<li>U+02DB OGONEK: try adding one of: canadian-aboriginal, yi</li>
-<li>U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: cherokee, tifinagh, coptic, math</li>
-<li>U+0306 COMBINING BREVE: try adding one of: tifinagh, old-permic</li>
-<li>U+0307 COMBINING DOT ABOVE: try adding one of: duployan, syriac, canadian-aboriginal, old-permic, tai-le, math, tifinagh, todhri, malayalam, hebrew, coptic</li>
-<li>U+030A COMBINING RING ABOVE: try adding one of: duployan, syriac</li>
-<li>U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: cherokee, osage</li>
-<li>U+030C COMBINING CARON: try adding one of: cherokee, tai-le</li>
+<li>U+02DB OGONEK: try adding one of: yi, canadian-aboriginal</li>
+<li>U+0302 COMBINING CIRCUMFLEX ACCENT: try adding one of: tifinagh, coptic, cherokee, math</li>
+<li>U+0306 COMBINING BREVE: try adding one of: old-permic, tifinagh</li>
+<li>U+0307 COMBINING DOT ABOVE: try adding one of: todhri, old-permic, tifinagh, canadian-aboriginal, math, syriac, tai-le, hebrew, coptic, duployan, malayalam</li>
+<li>U+030A COMBINING RING ABOVE: try adding one of: syriac, duployan</li>
+<li>U+030B COMBINING DOUBLE ACUTE ACCENT: try adding one of: osage, cherokee</li>
+<li>U+030C COMBINING CARON: try adding one of: tai-le, cherokee</li>
 <li>U+0312 COMBINING TURNED COMMA ABOVE: try adding math</li>
 <li>U+0326 COMBINING COMMA BELOW: try adding math</li>
 <li>U+0327 COMBINING CEDILLA: try adding math</li>
 <li>U+0338 COMBINING LONG SOLIDUS OVERLAY: try adding math</li>
-<li>U+0394 GREEK CAPITAL LETTER DELTA: try adding one of: math, elbasan, greek</li>
-<li>U+039C GREEK CAPITAL LETTER MU: try adding one of: greek, elbasan, math</li>
-<li>U+03A0 GREEK CAPITAL LETTER PI: try adding one of: elbasan, math, greek</li>
-<li>U+03A9 GREEK CAPITAL LETTER OMEGA: try adding one of: elbasan, math, greek</li>
+<li>U+0394 GREEK CAPITAL LETTER DELTA: try adding one of: elbasan, math, greek</li>
+<li>U+039C GREEK CAPITAL LETTER MU: try adding one of: elbasan, math, greek</li>
+<li>U+03A0 GREEK CAPITAL LETTER PI: try adding one of: math, greek, elbasan</li>
+<li>U+03A9 GREEK CAPITAL LETTER OMEGA: try adding one of: greek, elbasan, math</li>
 <li>U+03BC GREEK SMALL LETTER MU: try adding one of: greek, math</li>
-<li>U+03C0 GREEK SMALL LETTER PI: try adding one of: math, greek, yi</li>
+<li>U+03C0 GREEK SMALL LETTER PI: try adding one of: math, yi, greek</li>
 <li>U+0E3F THAI CURRENCY SYMBOL BAHT: try adding thai</li>
 <li>U+2000 EN QUAD: try adding symbols2</li>
 <li>U+2001 EM QUAD: try adding symbols2</li>
@@ -1146,7 +1285,7 @@ immediately.
 <li>U+2016 DOUBLE VERTICAL LINE: try adding math</li>
 <li>U+201B SINGLE HIGH-REVERSED-9 QUOTATION MARK: try adding adlam</li>
 <li>U+2021 DOUBLE DAGGER: try adding adlam</li>
-<li>U+202F NARROW NO-BREAK SPACE: try adding one of: yi, phags-pa, mongolian</li>
+<li>U+202F NARROW NO-BREAK SPACE: try adding one of: phags-pa, mongolian, yi</li>
 <li>U+2030 PER MILLE SIGN: try adding adlam</li>
 <li>U+205F MEDIUM MATHEMATICAL SPACE: try adding math</li>
 <li>U+2070 SUPERSCRIPT ZERO: try adding math</li>
@@ -1183,8 +1322,8 @@ immediately.
 <li>U+215E VULGAR FRACTION SEVEN EIGHTHS: try adding symbols</li>
 <li>U+2190 LEFTWARDS ARROW: try adding one of: math, symbols</li>
 <li>U+2192 RIGHTWARDS ARROW: try adding one of: symbols, math</li>
-<li>U+2194 LEFT RIGHT ARROW: try adding one of: math, symbols</li>
-<li>U+2195 UP DOWN ARROW: try adding one of: symbols, math</li>
+<li>U+2194 LEFT RIGHT ARROW: try adding one of: symbols, math</li>
+<li>U+2195 UP DOWN ARROW: try adding one of: math, symbols</li>
 <li>U+2196 NORTH WEST ARROW: try adding one of: symbols, math</li>
 <li>U+2197 NORTH EAST ARROW: try adding one of: symbols, math</li>
 <li>U+2198 SOUTH EAST ARROW: try adding one of: math, symbols</li>
@@ -1200,33 +1339,33 @@ immediately.
 <li>U+2260 NOT EQUAL TO: try adding math</li>
 <li>U+2264 LESS-THAN OR EQUAL TO: try adding math</li>
 <li>U+2265 GREATER-THAN OR EQUAL TO: try adding math</li>
-<li>U+2460 CIRCLED DIGIT ONE: try adding one of: mongolian, symbols, yi</li>
-<li>U+2461 CIRCLED DIGIT TWO: try adding one of: yi, mongolian, symbols</li>
+<li>U+2460 CIRCLED DIGIT ONE: try adding one of: symbols, yi, mongolian</li>
+<li>U+2461 CIRCLED DIGIT TWO: try adding one of: symbols, mongolian, yi</li>
 <li>U+2462 CIRCLED DIGIT THREE: try adding one of: mongolian, symbols, yi</li>
-<li>U+2463 CIRCLED DIGIT FOUR: try adding one of: yi, mongolian, symbols</li>
-<li>U+2464 CIRCLED DIGIT FIVE: try adding one of: yi, symbols, mongolian</li>
-<li>U+2465 CIRCLED DIGIT SIX: try adding one of: yi, mongolian, symbols</li>
-<li>U+2466 CIRCLED DIGIT SEVEN: try adding one of: symbols, mongolian, yi</li>
-<li>U+2467 CIRCLED DIGIT EIGHT: try adding one of: symbols, yi, mongolian</li>
-<li>U+2468 CIRCLED DIGIT NINE: try adding one of: yi, symbols, mongolian</li>
-<li>U+2469 CIRCLED NUMBER TEN: try adding one of: mongolian, symbols, yi</li>
+<li>U+2463 CIRCLED DIGIT FOUR: try adding one of: symbols, yi, mongolian</li>
+<li>U+2464 CIRCLED DIGIT FIVE: try adding one of: mongolian, symbols, yi</li>
+<li>U+2465 CIRCLED DIGIT SIX: try adding one of: symbols, mongolian, yi</li>
+<li>U+2466 CIRCLED DIGIT SEVEN: try adding one of: yi, symbols, mongolian</li>
+<li>U+2467 CIRCLED DIGIT EIGHT: try adding one of: yi, mongolian, symbols</li>
+<li>U+2468 CIRCLED DIGIT NINE: try adding one of: mongolian, symbols, yi</li>
+<li>U+2469 CIRCLED NUMBER TEN: try adding one of: symbols, mongolian, yi</li>
 <li>U+24EA CIRCLED DIGIT ZERO: try adding symbols</li>
 <li>U+24FF NEGATIVE CIRCLED DIGIT ZERO: try adding symbols</li>
 <li>U+25A0 BLACK SQUARE: try adding symbols</li>
 <li>U+25A1 WHITE SQUARE: try adding symbols</li>
 <li>U+25B2 BLACK UP-POINTING TRIANGLE: try adding symbols</li>
-<li>U+25B3 WHITE UP-POINTING TRIANGLE: try adding one of: math, symbols</li>
+<li>U+25B3 WHITE UP-POINTING TRIANGLE: try adding one of: symbols, math</li>
 <li>U+25B6 BLACK RIGHT-POINTING TRIANGLE: try adding symbols</li>
 <li>U+25B7 WHITE RIGHT-POINTING TRIANGLE: try adding one of: symbols, math</li>
 <li>U+25BC BLACK DOWN-POINTING TRIANGLE: try adding symbols</li>
 <li>U+25BD WHITE DOWN-POINTING TRIANGLE: try adding one of: math, symbols</li>
 <li>U+25C0 BLACK LEFT-POINTING TRIANGLE: try adding symbols</li>
-<li>U+25C1 WHITE LEFT-POINTING TRIANGLE: try adding one of: symbols, math</li>
+<li>U+25C1 WHITE LEFT-POINTING TRIANGLE: try adding one of: math, symbols</li>
 <li>U+25C6 BLACK DIAMOND: try adding symbols</li>
 <li>U+25C7 WHITE DIAMOND: try adding symbols</li>
 <li>U+25CA LOZENGE: try adding one of: math, symbols</li>
 <li>U+25CB WHITE CIRCLE: try adding symbols</li>
-<li>U+25CC DOTTED CIRCLE: try adding one of: khudawadi, saurashtra, lepcha, hebrew, bengali, chakma, math, tibetan, balinese, kaithi, khojki, tagalog, takri, cham, syriac, caucasian-albanian, tifinagh, mongolian, buhid, old-permic, adlam, wancho, warang-citi, devanagari, mahajani, tagbanwa, gunjala-gondi, lao, limbu, grantha, thai, kayah-li, kharoshthi, modi, pahawh-hmong, phags-pa, tai-tham, sogdian, syloti-nagri, gurmukhi, tamil, rejang, sharada, canadian-aboriginal, bassa-vah, hanunoo, masaram-gondi, psalter-pahlavi, malayalam, siddham, music, osage, brahmi, thaana, bhaiksuki, mandaic, kannada, dogra, sinhala, meetei-mayek, gujarati, symbols, tai-viet, soyombo, telugu, coptic, javanese, elbasan, buginese, tirhuta, zanabazar-square, miao, duployan, nko, newa, yi, hanifi-rohingya, armenian, new-tai-lue, oriya, sundanese, ahom, batak, manichaean, tai-le, mende-kikakui, myanmar, khmer, marchen</li>
+<li>U+25CC DOTTED CIRCLE: try adding one of: hanunoo, syriac, bengali, thai, tagalog, tamil, rejang, buhid, miao, gujarati, khmer, newa, osage, syloti-nagri, symbols, dogra, lao, math, myanmar, javanese, mahajani, adlam, psalter-pahlavi, khojki, zanabazar-square, grantha, mandaic, nko, takri, telugu, hebrew, bhaiksuki, batak, gunjala-gondi, caucasian-albanian, sharada, coptic, mende-kikakui, lepcha, phags-pa, warang-citi, balinese, ahom, cham, kayah-li, canadian-aboriginal, buginese, kharoshthi, meetei-mayek, armenian, mongolian, devanagari, khudawadi, old-permic, limbu, tai-tham, kannada, tagbanwa, marchen, tirhuta, soyombo, sundanese, manichaean, tai-le, music, bassa-vah, siddham, oriya, pahawh-hmong, gurmukhi, yi, malayalam, tai-viet, tifinagh, thaana, new-tai-lue, kaithi, tibetan, wancho, modi, saurashtra, chakma, elbasan, duployan, sinhala, hanifi-rohingya, brahmi, sogdian, masaram-gondi</li>
 <li>U+25CF BLACK CIRCLE: try adding symbols</li>
 <li>U+2776 DINGBAT NEGATIVE CIRCLED DIGIT ONE: try adding symbols</li>
 <li>U+2777 DINGBAT NEGATIVE CIRCLED DIGIT TWO: try adding symbols</li>
@@ -1360,6 +1499,454 @@ If you registered it recently, then it's safe to ignore this warning message. Ot
                                 
                                 
                                      [code: unknown]
+                                
+                            </span>
+                        </li>
+                
+                
+                </ul>
+            </div>
+        </details>
+    
+
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+    
+
+
+        
+            <h2>Outline Checks</h2>
+
+    
+        <h3>Are there any misaligned on-curve points?</h3>
+<div class='check__idlabel'>Check ID: outline_alignment_miss</div>
+
+<div class="rationale">
+    
+
+</div>
+
+
+    
+        <details>
+            <summary>
+                ⚠️
+                Siglo[wght].ttf
+                
+            </summary>
+            <div>
+                <ul>
+                
+                
+                        <li class='details_item'>
+                            <span class='details_indicator'>
+                            ⚠️ WARN
+                            </span>
+
+                            <span class='details_text'>
+                                
+                                    <p>The following glyphs have on-curve points which have potentially incorrect y coordinates:</p>
+<ul>
+<li>
+<ul>
+<li>uni1EB5 (U+1EB5): X=351.5,Y=698 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EA9 (U+1EA9): X=346,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EAB (U+1EAB): X=233.5,Y=702.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EAB (U+1EAB): X=182,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EA3 (U+1EA3): X=295,Y=699.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>atilde (U+00E3): X=191,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EC3 (U+1EC3): X=358,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EC5 (U+1EC5): X=245.5,Y=702.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EC5 (U+1EC5): X=194,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EBB (U+1EBB): X=307,Y=699.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EBD (U+1EBD): X=203,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EC9 (U+1EC9): X=135,Y=699.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>itilde (U+0129): X=51,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>ntilde (U+00F1): X=213,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1ED5 (U+1ED5): X=368,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1ED7 (U+1ED7): X=255.5,Y=702.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1ED7 (U+1ED7): X=204,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1ECF (U+1ECF): X=317,Y=699.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EDF (U+1EDF): X=325,Y=699.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EE1 (U+1EE1): X=221,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>otilde (U+00F5): X=213,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EE7 (U+1EE7): X=306,Y=699.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EED (U+1EED): X=306,Y=699.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EEF (U+1EEF): X=202,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>utilde (U+0169): X=202,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EF7 (U+1EF7): X=283,Y=699.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EF9 (U+1EF9): X=179,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Abreve.sc: X=330,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EB6.sc: X=330,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Adieresis.sc: X=256,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Adieresis.sc: X=256,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Adieresis.sc: X=403,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Adieresis.sc: X=403,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Cdotaccent.sc: X=318,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Cdotaccent.sc: X=318,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Ebreve.sc: X=293,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Edieresis.sc: X=219,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Edieresis.sc: X=219,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Edieresis.sc: X=366,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Edieresis.sc: X=366,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Edotaccent.sc: X=293,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Edotaccent.sc: X=293,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Gbreve.sc: X=329,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Gdotaccent.sc: X=329,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Gdotaccent.sc: X=329,Y=699 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Itilde.sc: X=194,Y=702 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>Itilde.sc: X=228,Y=702 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1ECE.sc: X=394,Y=701.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EE6.sc: X=377,Y=701.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni1EF6.sc: X=356,Y=701.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni2078 (U+2078): X=356,Y=702 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni2078 (U+2078): X=112,Y=698 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>comma (U+002C): X=133,Y=-1.5 (should be at baseline 0?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>semicolon (U+003B): X=133,Y=-1.5 (should be at baseline 0?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>questiondown (U+00BF): X=492,Y=-1 (should be at baseline 0?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>questiondown (U+00BF): X=536,Y=-1 (should be at baseline 0?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>braceleft (U+007B): X=145.5,Y=-1 (should be at baseline 0?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>braceright (U+007D): X=214,Y=-1 (should be at baseline 0?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>parenleft.case: X=237.5,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>parenright.case: X=122.5,Y=-1 (should be at baseline 0?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>quotesinglbase (U+201A): X=133,Y=-1.5 (should be at baseline 0?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>quotedblbase (U+201E): X=133,Y=-1.5 (should be at baseline 0?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>quotedblbase (U+201E): X=275,Y=-1.5 (should be at baseline 0?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uniF8FF (U+F8FF): X=339,Y=2 (should be at baseline 0?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni20B5 (U+20B5): X=324,Y=702 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>cent (U+00A2): X=323,Y=-2 (should be at baseline 0?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>cent (U+00A2): X=323,Y=-2 (should be at baseline 0?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>colonmonetary (U+20A1): X=324,Y=702 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni20B2 (U+20B2): X=324,Y=702 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni20BE (U+20BE): X=324,Y=702 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>tildecomb (U+0303): X=88,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>hookabovecomb (U+0309): X=213,Y=699.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni03060303: X=248.5,Y=698 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni03020309: X=244,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni03020303: X=131.5,Y=702.5 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>uni03020303: X=80,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+<li>
+<ul>
+<li>tilde (U+02DC): X=135,Y=701 (should be at cap-height 700?)</li>
+</ul>
+</li>
+</ul>
+                                
+                                
+                                     [code: found-misalignments]
                                 
                             </span>
                         </li>
