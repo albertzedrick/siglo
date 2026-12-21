@@ -10,10 +10,11 @@ H/Placeholder/Placeholder H/Placeholder HH/Placeholder OO/Placeholder O/Placehol
 "/A.sc/AE.sc B/B.sc/C.sc/D.sc/E.sc/Schwa.sc/Ezh.sc/F.sc/G.sc/Gstroke.sc/H.sc/Hbar.sc/I.sc/J.sc/K.sc/L.sc/M.sc/N.sc/Eng.sc/O.sc/Oslash.sc/OE.sc/P.sc/Thorn.sc/Q.sc/R.sc/S.sc/Saltillo.sc/Germandbls.sc/T.sc/U.sc/V.sc/W.sc/X.sc/Y.sc/Z.sc/Delta.sc/Pi.sc/Omega.sc",
 "HONG KONG
 Little Kitchen",
-"ǗĢ",
-"/U.sc/Uhorn.sc A",
+"ǗǙǛǕúüǘǚǜǖ/Udieresisacute.sc/Udieresiscaron.sc/Udieresisgrave.sc/Udieresismacron.sc",
+"ỌỘ",
 "ŐŰ´̋őű/Ohungarumlaut.sc/Uhungarumlaut.sc ̋/hungarumlautcomb.case",
-"aá̆ă/brevecomb_acutecomb ắặ/brevecomb_gravecomb ằ/brevecomb_hookabovecomb ẳ/brevecomb_tildecomb ẵǎâấậầẩẫäạàảāąåã"
+"aá̆ă/brevecomb_acutecomb ắặ/brevecomb_gravecomb ằ/brevecomb_hookabovecomb ẳ/brevecomb_tildecomb ẵǎâấậầẩẫäạàảāąåã",
+"/circumflexcomb_acutecomb.case ỐỘ/circumflexcomb_gravecomb.case Ồ/circumflexcomb_hookabovecomb.case Ổ/circumflexcomb_tildecomb.case ỖỚ"
 );
 axes = (
 {
@@ -1463,7 +1464,7 @@ color = 2;
 glyphname = Abrevedotbelow;
 kernLeft = A;
 kernRight = A;
-lastChange = "2026-12-18 14:04:01 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -1489,7 +1490,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (181,0);
+pos = (161,0);
 ref = dotbelowcomb;
 },
 {
@@ -1723,7 +1724,7 @@ color = 2;
 glyphname = Acircumflexdotbelow;
 kernLeft = A;
 kernRight = A;
-lastChange = "2026-12-18 14:04:01 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -1749,7 +1750,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (181,0);
+pos = (161,0);
 ref = dotbelowcomb;
 },
 {
@@ -1911,7 +1912,7 @@ color = 2;
 glyphname = Adotbelow;
 kernLeft = A;
 kernRight = A;
-lastChange = "2026-12-08 13:40:17 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -1933,7 +1934,7 @@ shapes = (
 ref = A;
 },
 {
-pos = (181,0);
+pos = (161,0);
 ref = dotbelowcomb;
 }
 );
@@ -3224,7 +3225,7 @@ color = 2;
 glyphname = Ecircumflexdotbelow;
 kernLeft = H;
 kernRight = E;
-lastChange = "2026-12-18 14:04:01 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -3250,7 +3251,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (100,0);
+pos = (80,0);
 ref = dotbelowcomb;
 },
 {
@@ -3448,7 +3449,7 @@ color = 2;
 glyphname = Edotbelow;
 kernLeft = H;
 kernRight = E;
-lastChange = "2026-12-08 13:40:17 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -3470,7 +3471,7 @@ shapes = (
 ref = E;
 },
 {
-pos = (100,0);
+pos = (80,0);
 ref = dotbelowcomb;
 }
 );
@@ -5402,7 +5403,7 @@ color = 2;
 glyphname = Idotbelow;
 kernLeft = H;
 kernRight = H;
-lastChange = "2026-12-08 13:40:17 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -5424,7 +5425,7 @@ shapes = (
 ref = I;
 },
 {
-pos = (-60,0);
+pos = (-80,0);
 ref = dotbelowcomb;
 }
 );
@@ -7083,7 +7084,7 @@ color = 2;
 glyphname = Ocircumflexdotbelow;
 kernLeft = O;
 kernRight = O;
-lastChange = "2026-12-18 14:04:01 +0000";
+lastChange = "2026-12-21 12:03:35 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -7109,7 +7110,7 @@ shapes = (
 ref = O;
 },
 {
-pos = (177,0);
+pos = (157,0);
 ref = dotbelowcomb;
 },
 {
@@ -7271,7 +7272,7 @@ color = 2;
 glyphname = Odotbelow;
 kernLeft = O;
 kernRight = O;
-lastChange = "2026-12-08 13:40:17 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -7293,7 +7294,7 @@ shapes = (
 ref = O;
 },
 {
-pos = (177,0);
+pos = (157,0);
 ref = dotbelowcomb;
 }
 );
@@ -7507,7 +7508,7 @@ color = 2;
 glyphname = Ohorndotbelow;
 kernLeft = O;
 kernRight = O;
-lastChange = "2026-12-12 00:36:02 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -7529,7 +7530,7 @@ shapes = (
 ref = Ohorn;
 },
 {
-pos = (177,0);
+pos = (157,0);
 ref = dotbelowcomb;
 }
 );
@@ -9571,7 +9572,7 @@ color = 2;
 glyphname = Udieresisacute;
 kernLeft = U;
 kernRight = U;
-lastChange = "2026-12-16 06:43:56 +0000";
+lastChange = "2026-12-19 03:43:18 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -9579,10 +9580,10 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(337,860,l),
-(457,980,l),
-(399,980,l),
-(301,860,l)
+(357,860,l),
+(477,980,l),
+(419,980,l),
+(321,860,l)
 );
 },
 {
@@ -10057,7 +10058,7 @@ color = 2;
 glyphname = Udotbelow;
 kernLeft = U;
 kernRight = U;
-lastChange = "2026-12-08 13:40:17 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -10079,7 +10080,7 @@ shapes = (
 ref = U;
 },
 {
-pos = (152,0);
+pos = (132,0);
 ref = dotbelowcomb;
 }
 );
@@ -10284,7 +10285,7 @@ color = 2;
 glyphname = Uhorndotbelow;
 kernLeft = U;
 kernRight = Uhorn;
-lastChange = "2026-12-08 13:40:17 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -10306,7 +10307,7 @@ shapes = (
 ref = Uhorn;
 },
 {
-pos = (152,0);
+pos = (132,0);
 ref = dotbelowcomb;
 }
 );
@@ -11184,7 +11185,7 @@ color = 2;
 glyphname = Ydotbelow;
 kernLeft = Y;
 kernRight = Y;
-lastChange = "2026-12-08 13:40:17 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -11206,7 +11207,7 @@ shapes = (
 ref = Y;
 },
 {
-pos = (172,0);
+pos = (152,0);
 ref = dotbelowcomb;
 }
 );
@@ -11951,7 +11952,7 @@ color = 2;
 glyphname = abrevedotbelow;
 kernLeft = a;
 kernRight = a;
-lastChange = "2026-12-18 14:04:01 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -11977,7 +11978,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (80,0);
+pos = (60,0);
 ref = dotbelowcomb;
 },
 {
@@ -12209,7 +12210,7 @@ color = 2;
 glyphname = acircumflexdotbelow;
 kernLeft = a;
 kernRight = a;
-lastChange = "2026-12-18 14:04:01 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -12235,7 +12236,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (80,0);
+pos = (60,0);
 ref = dotbelowcomb;
 },
 {
@@ -12397,7 +12398,7 @@ color = 2;
 glyphname = adotbelow;
 kernLeft = a;
 kernRight = a;
-lastChange = "2026-12-08 13:40:17 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -12419,7 +12420,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (80,0);
+pos = (60,0);
 ref = dotbelowcomb;
 }
 );
@@ -14086,7 +14087,7 @@ color = 2;
 glyphname = ecircumflexdotbelow;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-18 14:04:01 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -14112,7 +14113,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (85,0);
+pos = (65,0);
 ref = dotbelowcomb;
 },
 {
@@ -14310,7 +14311,7 @@ color = 2;
 glyphname = edotbelow;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-08 13:38:39 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -14332,7 +14333,7 @@ shapes = (
 ref = e;
 },
 {
-pos = (85,0);
+pos = (65,0);
 ref = dotbelowcomb;
 }
 );
@@ -15865,7 +15866,7 @@ color = 2;
 glyphname = idotbelow;
 kernLeft = i;
 kernRight = i;
-lastChange = "2026-12-11 04:51:03 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -15887,7 +15888,7 @@ shapes = (
 ref = i;
 },
 {
-pos = (-64,0);
+pos = (-84,0);
 ref = dotbelowcomb;
 }
 );
@@ -17740,7 +17741,7 @@ color = 2;
 glyphname = ocircumflexdotbelow;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-18 14:04:01 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -17766,7 +17767,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (105,0);
+pos = (85,0);
 ref = dotbelowcomb;
 },
 {
@@ -17928,7 +17929,7 @@ color = 2;
 glyphname = odotbelow;
 kernLeft = o;
 kernRight = o;
-lastChange = "2026-12-08 13:40:17 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -17950,7 +17951,7 @@ shapes = (
 ref = o;
 },
 {
-pos = (105,0);
+pos = (85,0);
 ref = dotbelowcomb;
 }
 );
@@ -18163,7 +18164,7 @@ color = 2;
 glyphname = ohorndotbelow;
 kernLeft = o;
 kernRight = ohorn;
-lastChange = "2026-12-08 13:40:17 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -18185,7 +18186,7 @@ shapes = (
 ref = ohorn;
 },
 {
-pos = (116,0);
+pos = (96,0);
 ref = dotbelowcomb;
 }
 );
@@ -20936,7 +20937,7 @@ color = 2;
 glyphname = udotbelow;
 kernLeft = u;
 kernRight = i;
-lastChange = "2026-12-08 13:38:38 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -20958,7 +20959,7 @@ shapes = (
 ref = u;
 },
 {
-pos = (86,0);
+pos = (66,0);
 ref = dotbelowcomb;
 }
 );
@@ -21142,7 +21143,7 @@ color = 2;
 glyphname = uhorndotbelow;
 kernLeft = u;
 kernRight = uhorn;
-lastChange = "2026-12-12 00:46:12 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -21164,7 +21165,7 @@ shapes = (
 ref = uhorn;
 },
 {
-pos = (85,0);
+pos = (65,0);
 ref = dotbelowcomb;
 }
 );
@@ -22142,7 +22143,7 @@ color = 2;
 glyphname = ydotbelow;
 kernLeft = v;
 kernRight = v;
-lastChange = "2026-12-08 13:38:37 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -22164,7 +22165,7 @@ shapes = (
 ref = y;
 },
 {
-pos = (299,0);
+pos = (279,0);
 ref = dotbelowcomb;
 }
 );
@@ -22756,7 +22757,7 @@ color = 6;
 glyphname = Abrevedotbelow.sc;
 kernLeft = A;
 kernRight = A;
-lastChange = "2026-12-18 14:04:01 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -22782,7 +22783,7 @@ shapes = (
 ref = A.sc;
 },
 {
-pos = (152,0);
+pos = (132,0);
 ref = dotbelowcomb;
 },
 {
@@ -23009,7 +23010,7 @@ color = 6;
 glyphname = Acircumflexdotbelow.sc;
 kernLeft = A;
 kernRight = A;
-lastChange = "2026-12-18 14:04:01 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -23035,7 +23036,7 @@ shapes = (
 ref = A.sc;
 },
 {
-pos = (152,0);
+pos = (132,0);
 ref = dotbelowcomb;
 },
 {
@@ -23192,7 +23193,7 @@ color = 6;
 glyphname = Adotbelow.sc;
 kernLeft = A;
 kernRight = A;
-lastChange = "2026-12-11 06:43:48 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -23214,7 +23215,7 @@ shapes = (
 ref = A.sc;
 },
 {
-pos = (152,0);
+pos = (132,0);
 ref = dotbelowcomb;
 }
 );
@@ -24435,7 +24436,7 @@ color = 6;
 glyphname = Ecircumflexdotbelow.sc;
 kernLeft = H;
 kernRight = E;
-lastChange = "2026-12-18 14:04:01 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -24461,7 +24462,7 @@ shapes = (
 ref = E.sc;
 },
 {
-pos = (79,0);
+pos = (59,0);
 ref = dotbelowcomb;
 },
 {
@@ -24653,7 +24654,7 @@ color = 6;
 glyphname = Edotbelow.sc;
 kernLeft = H;
 kernRight = E;
-lastChange = "2026-12-14 00:57:48 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -24675,7 +24676,7 @@ shapes = (
 ref = E.sc;
 },
 {
-pos = (79,0);
+pos = (59,0);
 ref = dotbelowcomb;
 }
 );
@@ -26239,7 +26240,7 @@ color = 6;
 glyphname = Idotbelow.sc;
 kernLeft = H;
 kernRight = H;
-lastChange = "2026-12-11 06:43:48 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -26261,7 +26262,7 @@ shapes = (
 ref = I.sc;
 },
 {
-pos = (-61,0);
+pos = (-81,0);
 ref = dotbelowcomb;
 }
 );
@@ -27818,7 +27819,7 @@ color = 6;
 glyphname = Ocircumflexdotbelow.sc;
 kernLeft = O;
 kernRight = O;
-lastChange = "2026-12-18 14:04:01 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -27844,7 +27845,7 @@ shapes = (
 ref = O.sc;
 },
 {
-pos = (149,0);
+pos = (129,0);
 ref = dotbelowcomb;
 },
 {
@@ -28001,7 +28002,7 @@ color = 6;
 glyphname = Odotbelow.sc;
 kernLeft = O;
 kernRight = O;
-lastChange = "2026-12-11 06:43:48 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -28023,7 +28024,7 @@ shapes = (
 ref = O.sc;
 },
 {
-pos = (149,0);
+pos = (129,0);
 ref = dotbelowcomb;
 }
 );
@@ -28232,7 +28233,7 @@ color = 6;
 glyphname = Ohorndotbelow.sc;
 kernLeft = O;
 kernRight = O;
-lastChange = "2026-12-16 06:40:45 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -28254,7 +28255,7 @@ shapes = (
 ref = Ohorn.sc;
 },
 {
-pos = (149,0);
+pos = (129,0);
 ref = dotbelowcomb;
 }
 );
@@ -30712,7 +30713,7 @@ color = 6;
 glyphname = Udotbelow.sc;
 kernLeft = U;
 kernRight = U;
-lastChange = "2026-12-14 00:51:09 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -30734,7 +30735,7 @@ shapes = (
 ref = U.sc;
 },
 {
-pos = (127,0);
+pos = (107,0);
 ref = dotbelowcomb;
 }
 );
@@ -30935,7 +30936,7 @@ color = 6;
 glyphname = Uhorndotbelow.sc;
 kernLeft = U;
 kernRight = Uhorn;
-lastChange = "2026-12-13 06:36:55 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -30957,7 +30958,7 @@ shapes = (
 ref = Uhorn.sc;
 },
 {
-pos = (127,0);
+pos = (107,0);
 ref = dotbelowcomb;
 }
 );
@@ -31811,7 +31812,7 @@ color = 6;
 glyphname = Ydotbelow.sc;
 kernLeft = Y;
 kernRight = Y;
-lastChange = "2026-12-14 00:51:09 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 layerId = "ECC881E9-C0E0-445D-B540-E921D52F9B88";
@@ -31833,7 +31834,7 @@ shapes = (
 ref = Y.sc;
 },
 {
-pos = (147,0);
+pos = (127,0);
 ref = dotbelowcomb;
 }
 );
@@ -53435,7 +53436,7 @@ unicode = 795;
 {
 color = 2;
 glyphname = dotbelowcomb;
-lastChange = "2026-12-09 03:43:31 +0000";
+lastChange = "2026-12-21 12:03:35 +0000";
 layers = (
 {
 anchors = (
@@ -53462,11 +53463,11 @@ width = 298;
 anchors = (
 {
 name = _bottom;
-pos = (200,0);
+pos = (220,0);
 },
 {
 name = bottom;
-pos = (200,-192);
+pos = (220,-250);
 }
 );
 layerId = "53353339-1EBA-4D2C-921E-EB42A8BE4879";
@@ -55288,7 +55289,7 @@ width = 360;
 {
 color = 0;
 glyphname = circumflexcomb_gravecomb.case;
-lastChange = "2026-12-18 14:00:55 +0000";
+lastChange = "2026-12-21 12:05:32 +0000";
 layers = (
 {
 anchors = (
@@ -55346,19 +55347,19 @@ nodes = (
 (80,740,l),
 (142,786,l),
 (204,740,l),
-(295,740,l),
-(194,855,l),
-(91,855,l),
-(-11,740,l)
+(315,740,l),
+(214,855,l),
+(71,855,l),
+(-31,740,l)
 );
 },
 {
 closed = 1;
 nodes = (
-(372,796,l),
-(295,900,l),
-(184,900,l),
-(284,796,l)
+(350,900,l),
+(219,900,l),
+(319,796,l),
+(427,796,l)
 );
 }
 );
@@ -55503,7 +55504,7 @@ nodes = (
 );
 }
 );
-width = 360;
+width = 270;
 },
 {
 anchors = (
@@ -55563,7 +55564,7 @@ width = 360;
 {
 color = 0;
 glyphname = circumflexcomb_hookabovecomb.case;
-lastChange = "2026-12-18 14:00:55 +0000";
+lastChange = "2026-12-21 14:36:56 +0000";
 layers = (
 {
 anchors = (
@@ -55638,10 +55639,10 @@ nodes = (
 (54,740,l),
 (116,786,l),
 (178,740,l),
-(269,740,l),
-(168,855,l),
-(65,855,l),
-(-37,740,l)
+(289,740,l),
+(188,855,l),
+(45,855,l),
+(-57,740,l)
 );
 },
 {
@@ -55654,20 +55655,20 @@ nodes = (
 (397,915,o),
 (329,928,o),
 (280,928,cs),
-(243,928,o),
-(224,925,o),
-(195,917,c),
-(195,851,l),
-(215,856,o),
-(227,858,o),
-(246,858,cs),
-(273,858,o),
-(296,849,o),
-(296,830,cs),
-(296,817,o),
-(287,810,o),
-(275,804,c),
-(275,796,l)
+(247,928,o),
+(231,925,o),
+(205,917,c),
+(205,859,l),
+(219,862,o),
+(228,863,o),
+(242,863,cs),
+(266,863,o),
+(286,852,o),
+(286,830,cs),
+(286,817,o),
+(277,810,o),
+(265,804,c),
+(265,796,l)
 );
 }
 );
@@ -57967,7 +57968,7 @@ width = 700;
 },
 {
 glyphname = idotbelowdotless;
-lastChange = "2026-12-08 13:40:17 +0000";
+lastChange = "2026-12-21 12:03:40 +0000";
 layers = (
 {
 anchors = (
@@ -58001,7 +58002,7 @@ shapes = (
 ref = idotless;
 },
 {
-pos = (-64,0);
+pos = (-84,0);
 ref = dotbelowcomb;
 }
 );
