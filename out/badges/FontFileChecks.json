@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "Font File Checks",
-  "message": "ERRORED",
-  "color": "red"
+  "message": "83%",
+  "color": "green"
 }

@@ -2,8 +2,8 @@
 .appVersion = "4209";
 .formatVersion = 3;
 DisplayStrings = (
-"HHÂUAǗHHǙǛǕuǘǚǜǖ/U.sc/Udieresisacute.sc/Udieresiscaron.sc/Udieresisgrave.sc/Udieresismacron.sc GC",
-"HHꞋHH",
+"̈̇̀́̋/caroncomb.alt ̛̣̦̂̌̆̊̃̄̉̒/commaaccentcomb.loclMAH ̵̶̷̸̧̨/brevecomb_acutecomb/brevecomb_gravecomb/brevecomb_hookabovecomb/brevecomb_tildecomb/circumflexcomb_acutecomb/circumflexcomb_gravecomb/circumflexcomb_hookabovecomb/circumflexcomb_tildecomb/dieresiscomb.case/dotaccentcomb.case/gravecomb.case/acutecomb.case/hungarumlautcomb.case/circumflexcomb.case/circumflexcomb_gravecomb.case/circumflexcomb_acutecomb.case/circumflexcomb_tildecomb.case/circumflexcomb_hookabovecomb.case/caroncomb.case/brevecomb.case/brevecomb_gravecomb.case/brevecomb_acutecomb.case/brevecomb_tildecomb.case/brevecomb_hookabovecomb.case/ringcomb.case/tildecomb.case/macroncomb.case/hookabovecomb.case/strokeshortcomb.case/slashshortcomb.case/slashlongcomb.case/dieresiscomb.i",
+"Ề",
 "̈̇̀́̋̂̌̆̊̃̄̉/brevecomb_acutecomb/brevecomb_gravecomb/brevecomb_hookabovecomb/brevecomb_tildecomb/circumflexcomb_acutecomb/circumflexcomb_gravecomb/circumflexcomb_hookabovecomb/circumflexcomb_tildecomb/dieresiscomb.case/dotaccentcomb.case/gravecomb.case/acutecomb.case/hungarumlautcomb.case/circumflexcomb.case/circumflexcomb_gravecomb.case/circumflexcomb_acutecomb.case/circumflexcomb_tildecomb.case/circumflexcomb_hookabovecomb.case/caroncomb.case/brevecomb.case/brevecomb_gravecomb.case/brevecomb_acutecomb.case/brevecomb_tildecomb.case/brevecomb_hookabovecomb.case/ringcomb.case/tildecomb.case/macroncomb.case/hookabovecomb.case",
 "/G.sc/Gstroke.sc CAQAHOoAHHOZOHH
 H/Placeholder/Placeholder H/Placeholder HH/Placeholder OO/Placeholder O/Placeholder/Placeholder O",
@@ -55289,7 +55289,7 @@ width = 360;
 {
 color = 0;
 glyphname = circumflexcomb_gravecomb.case;
-lastChange = "2026-12-21 12:05:32 +0000";
+lastChange = "2026-12-22 02:49:24 +0000";
 layers = (
 {
 anchors = (
@@ -55356,10 +55356,10 @@ nodes = (
 {
 closed = 1;
 nodes = (
+(427,796,l),
 (350,900,l),
 (219,900,l),
-(319,796,l),
-(427,796,l)
+(319,796,l)
 );
 }
 );
@@ -55564,7 +55564,7 @@ width = 360;
 {
 color = 0;
 glyphname = circumflexcomb_hookabovecomb.case;
-lastChange = "2026-12-21 14:36:56 +0000";
+lastChange = "2026-12-22 01:50:31 +0000";
 layers = (
 {
 anchors = (
@@ -59745,5 +59745,5 @@ tH = "38";
 };
 };
 versionMajor = 1;
-versionMinor = 12;
+versionMinor = 13;
 }
