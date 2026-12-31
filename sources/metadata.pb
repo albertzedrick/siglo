@@ -1,0 +1,6 @@
+subsets: "latin"
+subsets: "latin-ext"
+subsets: "math"
+subsets: "symbols"
+subsets: "symbols2"
+subsets: "vietnamese"

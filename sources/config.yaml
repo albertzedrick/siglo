@@ -61,8 +61,18 @@ flattenComponents: true
 # list which is used for all VFs. Note that the build will fail
 # if you specify a dictionary which does not contain an entry
 # for each VF file built.
+axisOrder:
+  - opsz
+  - wght
 stat:
-  Siglo[wght].ttf:
+  Siglo[opsz,wght].ttf:
+  - name: Optical Size
+    tag: opsz
+    values:
+      - name: 12pt
+        value: 12
+      - name: 36pt
+        value: 36
   - name: Weight
     tag: wght
     values:
